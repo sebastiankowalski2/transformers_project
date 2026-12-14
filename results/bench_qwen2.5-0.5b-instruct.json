@@ -1,0 +1,16 @@
+{
+ "model": "qwen2.5-0.5b-instruct",
+ "arch": "Decoder-only",
+ "params_M": 494.032768,
+ "load_s": 8.681728899944574,
+ "ram_after_load_mb": 1145.24609375,
+ "threads": 2,
+ "device": "cpu",
+ "latency_s": 12.544391719996929,
+ "ttft_ms": 1368.0366332642734,
+ "tokens_per_s": 5.1149413963435215,
+ "tokens_per_s_decode": 5.654493782474035,
+ "gen_tokens": 64,
+ "ram_peak_mb": 1453.33203125,
+ "disk_mb": 942.3250398635864
+}

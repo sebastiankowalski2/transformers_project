@@ -1,0 +1,169 @@
+model,id,lang,text,n_words,n_tokens,n_with_special,tokens_per_word,n_unk
+herbert-base,0,pl,Warszawa jest stolicą Polski.,4,5,7,1.25,0
+herbert-base,1,pl,Zażółć gęślą jaźń.,3,9,11,3.0,0
+herbert-base,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,14,16,1.4,0
+herbert-base,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,13,15,1.625,0
+herbert-base,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,21,23,1.6153846153846154,0
+herbert-base,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,9,11,1.2857142857142858,0
+herbert-base,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,20,22,4.0,1
+herbert-base,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,26,28,2.3636363636363638,0
+herbert-base,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,15,17,1.6666666666666667,0
+herbert-base,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,15,17,2.142857142857143,0
+herbert-base,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,21,23,2.625,0
+herbert-base,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,19,21,2.375,0
+herbert-base,12,en,Warsaw is the capital of Poland.,6,10,12,1.6666666666666667,0
+herbert-base,13,en,Artificial intelligence is changing the way we work and learn.,10,21,23,2.1,0
+herbert-base,14,en,The patient received 2.5 mg of ramipril twice daily.,9,21,23,2.3333333333333335,0
+herbert-base,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,27,29,2.4545454545454546,0
+herbert-base,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,29,31,5.8,1
+herbert-base,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,30,32,3.3333333333333335,0
+herbert-base,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,20,22,2.857142857142857,0
+herbert-base,19,en,Antidisestablishmentarianism is a notoriously long word.,6,22,24,3.6666666666666665,0
+herbert-base,20,en,Transformers use multi-head attention and positional encoding.,7,21,23,3.0,0
+herbert-base,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,31,33,3.4444444444444446,0
+herbert-base,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,26,28,2.6,0
+herbert-base,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,29,31,3.625,0
+xlm-roberta-base,0,pl,Warszawa jest stolicą Polski.,4,7,9,1.75,0
+xlm-roberta-base,1,pl,Zażółć gęślą jaźń.,3,11,13,3.6666666666666665,0
+xlm-roberta-base,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,19,21,1.9,0
+xlm-roberta-base,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,13,15,1.625,0
+xlm-roberta-base,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,19,21,1.4615384615384615,0
+xlm-roberta-base,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,22,24,3.142857142857143,0
+xlm-roberta-base,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,21,23,4.2,0
+xlm-roberta-base,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,29,31,2.6363636363636362,0
+xlm-roberta-base,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,12,14,1.3333333333333333,0
+xlm-roberta-base,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,17,19,2.4285714285714284,0
+xlm-roberta-base,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,27,29,3.375,0
+xlm-roberta-base,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,18,20,2.25,0
+xlm-roberta-base,12,en,Warsaw is the capital of Poland.,6,8,10,1.3333333333333333,0
+xlm-roberta-base,13,en,Artificial intelligence is changing the way we work and learn.,10,12,14,1.2,0
+xlm-roberta-base,14,en,The patient received 2.5 mg of ramipril twice daily.,9,12,14,1.3333333333333333,0
+xlm-roberta-base,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,20,22,1.8181818181818181,0
+xlm-roberta-base,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,22,24,4.4,0
+xlm-roberta-base,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,22,24,2.4444444444444446,0
+xlm-roberta-base,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,13,15,1.8571428571428572,0
+xlm-roberta-base,19,en,Antidisestablishmentarianism is a notoriously long word.,6,16,18,2.6666666666666665,0
+xlm-roberta-base,20,en,Transformers use multi-head attention and positional encoding.,7,15,17,2.142857142857143,0
+xlm-roberta-base,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,18,20,2.0,0
+xlm-roberta-base,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,22,24,2.2,0
+xlm-roberta-base,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,18,20,2.25,0
+distilbert-multi,0,pl,Warszawa jest stolicą Polski.,4,7,9,1.75,0
+distilbert-multi,1,pl,Zażółć gęślą jaźń.,3,12,14,4.0,0
+distilbert-multi,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,21,23,2.1,0
+distilbert-multi,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,17,19,2.125,0
+distilbert-multi,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,26,28,2.0,0
+distilbert-multi,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,31,33,4.428571428571429,0
+distilbert-multi,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,22,24,4.4,0
+distilbert-multi,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,28,30,2.5454545454545454,0
+distilbert-multi,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,16,18,1.7777777777777777,0
+distilbert-multi,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,23,25,3.2857142857142856,0
+distilbert-multi,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,33,35,4.125,1
+distilbert-multi,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,25,27,3.125,0
+distilbert-multi,12,en,Warsaw is the capital of Poland.,6,7,9,1.1666666666666667,0
+distilbert-multi,13,en,Artificial intelligence is changing the way we work and learn.,10,12,14,1.2,0
+distilbert-multi,14,en,The patient received 2.5 mg of ramipril twice daily.,9,15,17,1.6666666666666667,0
+distilbert-multi,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,21,23,1.9090909090909092,0
+distilbert-multi,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,22,24,4.4,0
+distilbert-multi,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,24,26,2.6666666666666665,0
+distilbert-multi,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,19,21,2.7142857142857144,0
+distilbert-multi,19,en,Antidisestablishmentarianism is a notoriously long word.,6,15,17,2.5,0
+distilbert-multi,20,en,Transformers use multi-head attention and positional encoding.,7,12,14,1.7142857142857142,0
+distilbert-multi,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,17,19,1.8888888888888888,0
+distilbert-multi,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,22,24,2.2,3
+distilbert-multi,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,19,21,2.375,0
+qwen2.5-0.5b-instruct,0,pl,Warszawa jest stolicą Polski.,4,10,10,2.5,0
+qwen2.5-0.5b-instruct,1,pl,Zażółć gęślą jaźń.,3,12,12,4.0,0
+qwen2.5-0.5b-instruct,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,21,21,2.1,0
+qwen2.5-0.5b-instruct,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,22,22,2.75,0
+qwen2.5-0.5b-instruct,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,43,43,3.3076923076923075,0
+qwen2.5-0.5b-instruct,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,34,34,4.857142857142857,0
+qwen2.5-0.5b-instruct,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,21,21,4.2,0
+qwen2.5-0.5b-instruct,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,35,35,3.1818181818181817,0
+qwen2.5-0.5b-instruct,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,23,23,2.5555555555555554,0
+qwen2.5-0.5b-instruct,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,21,21,3.0,0
+qwen2.5-0.5b-instruct,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,33,33,4.125,0
+qwen2.5-0.5b-instruct,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,21,21,2.625,0
+qwen2.5-0.5b-instruct,12,en,Warsaw is the capital of Poland.,6,8,8,1.3333333333333333,0
+qwen2.5-0.5b-instruct,13,en,Artificial intelligence is changing the way we work and learn.,10,12,12,1.2,0
+qwen2.5-0.5b-instruct,14,en,The patient received 2.5 mg of ramipril twice daily.,9,15,15,1.6666666666666667,0
+qwen2.5-0.5b-instruct,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,28,28,2.5454545454545454,0
+qwen2.5-0.5b-instruct,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,16,16,3.2,0
+qwen2.5-0.5b-instruct,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,27,27,3.0,0
+qwen2.5-0.5b-instruct,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,21,21,3.0,0
+qwen2.5-0.5b-instruct,19,en,Antidisestablishmentarianism is a notoriously long word.,6,12,12,2.0,0
+qwen2.5-0.5b-instruct,20,en,Transformers use multi-head attention and positional encoding.,7,10,10,1.4285714285714286,0
+qwen2.5-0.5b-instruct,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,16,16,1.7777777777777777,0
+qwen2.5-0.5b-instruct,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,19,19,1.9,0
+qwen2.5-0.5b-instruct,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,15,15,1.875,0
+gpt2,0,pl,Warszawa jest stolicą Polski.,4,12,12,3.0,0
+gpt2,1,pl,Zażółć gęślą jaźń.,3,21,21,7.0,0
+gpt2,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,35,35,3.5,0
+gpt2,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,25,25,3.125,0
+gpt2,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,45,45,3.4615384615384617,0
+gpt2,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,42,42,6.0,0
+gpt2,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,26,26,5.2,0
+gpt2,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,33,33,3.0,0
+gpt2,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,19,19,2.111111111111111,0
+gpt2,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,35,35,5.0,0
+gpt2,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,47,47,5.875,0
+gpt2,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,34,34,4.25,0
+gpt2,12,en,Warsaw is the capital of Poland.,6,8,8,1.3333333333333333,0
+gpt2,13,en,Artificial intelligence is changing the way we work and learn.,10,12,12,1.2,0
+gpt2,14,en,The patient received 2.5 mg of ramipril twice daily.,9,14,14,1.5555555555555556,0
+gpt2,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,21,21,1.9090909090909092,0
+gpt2,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,24,24,4.8,0
+gpt2,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,22,22,2.4444444444444446,0
+gpt2,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,17,17,2.4285714285714284,0
+gpt2,19,en,Antidisestablishmentarianism is a notoriously long word.,6,11,11,1.8333333333333333,0
+gpt2,20,en,Transformers use multi-head attention and positional encoding.,7,11,11,1.5714285714285714,0
+gpt2,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,17,17,1.8888888888888888,0
+gpt2,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,22,22,2.2,0
+gpt2,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,18,18,2.25,0
+flan-t5-base,0,pl,Warszawa jest stolicą Polski.,4,15,16,3.75,1
+flan-t5-base,1,pl,Zażółć gęślą jaźń.,3,12,13,4.0,5
+flan-t5-base,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,42,43,4.2,1
+flan-t5-base,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,32,33,4.0,1
+flan-t5-base,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,52,53,4.0,3
+flan-t5-base,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,52,53,7.428571428571429,1
+flan-t5-base,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,25,26,5.0,2
+flan-t5-base,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,44,45,4.0,1
+flan-t5-base,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,26,27,2.888888888888889,1
+flan-t5-base,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,40,41,5.714285714285714,4
+flan-t5-base,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,52,53,6.5,4
+flan-t5-base,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,37,38,4.625,5
+flan-t5-base,12,en,Warsaw is the capital of Poland.,6,8,9,1.3333333333333333,0
+flan-t5-base,13,en,Artificial intelligence is changing the way we work and learn.,10,11,12,1.1,0
+flan-t5-base,14,en,The patient received 2.5 mg of ramipril twice daily.,9,14,15,1.5555555555555556,0
+flan-t5-base,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,19,20,1.7272727272727273,1
+flan-t5-base,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,20,21,4.0,1
+flan-t5-base,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,26,27,2.888888888888889,0
+flan-t5-base,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,16,17,2.2857142857142856,0
+flan-t5-base,19,en,Antidisestablishmentarianism is a notoriously long word.,6,17,18,2.8333333333333335,0
+flan-t5-base,20,en,Transformers use multi-head attention and positional encoding.,7,14,15,2.0,0
+flan-t5-base,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,16,17,1.7777777777777777,1
+flan-t5-base,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,24,25,2.4,0
+flan-t5-base,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,21,22,2.625,0
+mt5-small,0,pl,Warszawa jest stolicą Polski.,4,7,8,1.75,0
+mt5-small,1,pl,Zażółć gęślą jaźń.,3,12,13,4.0,0
+mt5-small,2,pl,"Sztuczna inteligencja zmienia sposób, w jaki pracujemy i uczymy się.",10,20,21,2.0,0
+mt5-small,3,pl,"Pacjent otrzymał 2,5 mg ramiprilu dwa razy dziennie.",8,17,18,2.125,0
+mt5-small,4,pl,Rozporządzenie Ministra Zdrowia z dnia 12.03.2021 r. weszło w życie 1 kwietnia 2021.,13,30,31,2.3076923076923075,0
+mt5-small,5,pl,Nieproporcjonalnie wysokie koszty ubezpieczeniowe spowodowały niezadowolenie obywateli.,7,23,24,3.2857142857142856,0
+mt5-small,6,pl,Mechanizm self-attention oblicza macierz Q·Kᵀ/√d_k.,5,19,20,3.8,0
+mt5-small,7,pl,Napisz do mnie na jan.kowalski@example.pl lub zadzwoń: +48 600 123 456.,11,24,25,2.1818181818181817,0
+mt5-small,8,pl,"Cena wynosi 1 299,99 zł (w tym 23% VAT).",9,14,15,1.5555555555555556,0
+mt5-small,9,pl,Transformery wykorzystują wielogłowicową uwagę i kodowanie pozycyjne.,7,18,19,2.5714285714285716,0
+mt5-small,10,pl,Dźwiękonaśladowczy wyraz „chrząszcz” brzmi w trzcinie w Szczebrzeszynie.,8,27,28,3.375,0
+mt5-small,11,pl,"Algorytm ma złożoność O(n²), a pamięć rośnie liniowo.",8,20,21,2.5,0
+mt5-small,12,en,Warsaw is the capital of Poland.,6,8,9,1.3333333333333333,0
+mt5-small,13,en,Artificial intelligence is changing the way we work and learn.,10,14,15,1.4,0
+mt5-small,14,en,The patient received 2.5 mg of ramipril twice daily.,9,15,16,1.6666666666666667,0
+mt5-small,15,en,"The regulation entered into force on 04/01/2021 (see Art. 12, §3).",11,18,19,1.6363636363636365,0
+mt5-small,16,en,The self-attention mechanism computes softmax(QKᵀ/√d_k)V.,5,20,21,4.0,0
+mt5-small,17,en,Contact me at john.smith@example.com or call +1 (555) 123-4567.,9,19,20,2.111111111111111,0
+mt5-small,18,en,"The price is $1,299.99 (incl. 23% VAT).",7,13,14,1.8571428571428572,0
+mt5-small,19,en,Antidisestablishmentarianism is a notoriously long word.,6,13,14,2.1666666666666665,0
+mt5-small,20,en,Transformers use multi-head attention and positional encoding.,7,13,14,1.8571428571428572,0
+mt5-small,21,en,"The algorithm has O(n^2) complexity, while memory grows linearly.",9,20,21,2.2222222222222223,0
+mt5-small,22,en,He said: “It's 5 o'clock; let's go!” — and left.,10,22,23,2.2,0
+mt5-small,23,en,"def forward(self, x): return self.fc(x)  # linear layer",8,19,20,2.375,0

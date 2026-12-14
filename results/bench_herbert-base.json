@@ -1,0 +1,13 @@
+{
+ "model": "herbert-base",
+ "arch": "Encoder-only",
+ "params_M": 124.44288,
+ "load_s": 8.289460600353777,
+ "ram_after_load_mb": 608.65625,
+ "threads": 2,
+ "device": "cpu",
+ "latency_s": 0.08667718657050971,
+ "input_tokens_per_s": 250.931079567366,
+ "ram_peak_mb": 912.39453125,
+ "disk_mb": 474.7339630126953
+}

@@ -1,0 +1,16 @@
+lang,text,gold,pred,conf,correct
+pl,Produkt spełnił wszystkie moje oczekiwania.,positive,positive,0.916,True
+pl,"Obsługa była fatalna, nigdy więcej tu nie wrócę.",negative,negative,0.941,True
+pl,Paczka dotarła we wtorek.,neutral,neutral,0.71,True
+pl,"Świetna jakość, polecam każdemu!",positive,positive,0.931,True
+pl,"Telefon zepsuł się po tygodniu, rozczarowanie.",negative,negative,0.919,True
+pl,Film trwa dwie godziny i jest nakręcony w Krakowie.,neutral,neutral,0.766,True
+pl,"Jedzenie było pyszne, a kelnerka bardzo miła.",positive,positive,0.922,True
+pl,Aplikacja ciągle się zawiesza i jest bezużyteczna.,negative,negative,0.828,True
+en,This product exceeded all my expectations.,positive,positive,0.919,True
+en,"Terrible service, I will never come back.",negative,negative,0.947,True
+en,The package arrived on Tuesday.,neutral,neutral,0.769,True
+en,The battery life is amazing and the screen is gorgeous.,positive,positive,0.929,True
+en,"It broke after one week, total waste of money.",negative,negative,0.948,True
+en,The meeting is scheduled for 3 pm in room 12.,neutral,neutral,0.84,True
+en,I absolutely loved the new album.,positive,positive,0.941,True

@@ -1,0 +1,15 @@
+model,lang,tokens_per_word,n_unk
+distilbert-multi,en,2.200129268879269,3
+distilbert-multi,pl,2.9718765031265035,1
+flan-t5-base,en,2.2105729918229917,3
+flan-t5-base,pl,4.67556216931217,29
+gpt2,en,2.117887205387205,0
+gpt2,pl,4.2935541310541305,0
+herbert-base,en,3.07342772967773,1
+herbert-base,pl,2.112438256188256,1
+mt5-small,en,2.0688041125541123,0
+mt5-small,pl,2.6210174085174085,0
+qwen2.5-0.5b-instruct,en,2.0772336459836462,0
+qwen2.5-0.5b-instruct,pl,3.266850741850742,0
+xlm-roberta-base,en,2.1371632996632997,0
+xlm-roberta-base,pl,2.4807775557775558,0

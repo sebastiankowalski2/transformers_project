@@ -1,0 +1,10 @@
+system,EM,F1,time_s,lang
+Decoder-only (Qwen2.5-0.5B),0.9,0.927,9.248,all
+Encoder-only (xlm-r squad2),0.967,0.991,0.134,all
+Encoder–Decoder (FLAN-T5),0.8,0.89,0.524,all
+Decoder-only (Qwen2.5-0.5B),0.933,0.988,8.075,en
+Decoder-only (Qwen2.5-0.5B),0.867,0.867,10.421,pl
+Encoder-only (xlm-r squad2),0.933,0.982,0.118,en
+Encoder-only (xlm-r squad2),1.0,1.0,0.15,pl
+Encoder–Decoder (FLAN-T5),0.933,0.978,0.411,en
+Encoder–Decoder (FLAN-T5),0.667,0.802,0.638,pl

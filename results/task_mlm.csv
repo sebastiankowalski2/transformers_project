@@ -1,0 +1,39 @@
+model,lang,text,gold,top5,probs,top1_hit,top5_hit
+mlm_pl,pl,Warszawa jest stolicą [MASK].,polski,"['polski', 'kraju', 'województwa', 'regionu', 'europy']","[0.41, 0.098, 0.082, 0.03, 0.027]",True,True
+mlm_pl,pl,Kraków leży nad rzeką [MASK].,wisłą,"['wisłą', 'wisłę', 'wisła', 'dunajcem', 'jordan']","[0.656, 0.07, 0.059, 0.036, 0.014]",True,True
+mlm_pl,pl,Woda wrze w temperaturze 100 stopni [MASK].,celsjusza,"['celsjusza', 'c', 'poniżej', 'powyżej', 'dziennie']","[0.704, 0.286, 0.001, 0.001, 0.0]",True,True
+mlm_pl,pl,Mikołaj Kopernik był polskim [MASK].,astronomem,"['politykiem', 'poetą', 'bohaterem', 'papieżem', 'królem']","[0.2, 0.176, 0.061, 0.058, 0.053]",False,False
+mlm_pl,pl,W lecie jest bardzo [MASK].,gorąco,"['ciepło', 'gorąco', 'zimno', 'przyjemnie', 'ciepłe']","[0.508, 0.108, 0.055, 0.053, 0.02]",False,True
+mlm_pl,pl,Python to popularny język [MASK].,programowania,"['programowania', 'chiński', 'angielski', 'matematyki', 'angielskiego']","[0.928, 0.008, 0.006, 0.004, 0.003]",True,True
+mlm_pl,pl,Pies jest najlepszym przyjacielem [MASK].,człowieka,"['człowieka', 'rodziny', 'ludzi', 'kobiety', 'dziecka']","[0.529, 0.038, 0.033, 0.033, 0.031]",True,True
+mlm_pl,pl,Sztuczna inteligencja zmienia [MASK].,świat,"['świat', 'rzeczywistość', 'polskę', 'życie', 'społeczeństwo']","[0.594, 0.063, 0.031, 0.025, 0.019]",True,True
+mlm_xlmr,pl,Warszawa jest stolicą [MASK].,polski,"['kultury', 'nauki', 'miasta', '.', 'polski']","[0.11, 0.046, 0.041, 0.041, 0.04]",False,True
+mlm_xlmr,pl,Kraków leży nad rzeką [MASK].,wisłą,"['.', '...', 'wodą', ',', 'kraków']","[0.16, 0.045, 0.032, 0.029, 0.019]",False,False
+mlm_xlmr,pl,Woda wrze w temperaturze 100 stopni [MASK].,celsjusza,"['c', '.', 'c', 'a', 'cel']","[0.547, 0.115, 0.046, 0.026, 0.016]",False,False
+mlm_xlmr,pl,Mikołaj Kopernik był polskim [MASK].,astronomem,"['premier', 'pierwszym', 'filozof', 'król', 'samochodem']","[0.086, 0.08, 0.07, 0.061, 0.048]",False,False
+mlm_xlmr,pl,W lecie jest bardzo [MASK].,gorąco,"['ciepło', 'gorąco', 'dobrze', 'ładnie', 'ciepła']","[0.354, 0.121, 0.106, 0.039, 0.037]",False,True
+mlm_xlmr,pl,Python to popularny język [MASK].,programowania,"['.', 'angielski', 'w', ',', 'na']","[0.315, 0.112, 0.059, 0.048, 0.041]",False,False
+mlm_xlmr,pl,Pies jest najlepszym przyjacielem [MASK].,człowieka,"['.', 'człowieka', '!', 'rodziny', 'ludzi']","[0.356, 0.132, 0.046, 0.033, 0.024]",False,True
+mlm_xlmr,pl,Sztuczna inteligencja zmienia [MASK].,świat,"['świat', 'się', 'życie', 'klimat', 'wszystko']","[0.182, 0.157, 0.066, 0.032, 0.025]",True,True
+mlm_xlmr,en,Paris is the capital of [MASK].,france,"['france', 'europe', 'paris', 'french', 'spain']","[0.609, 0.226, 0.05, 0.016, 0.013]",True,True
+mlm_xlmr,en,The cat sat on the [MASK].,mat,"['sofa', 'bed', 'floor', 'table', 'ground']","[0.237, 0.202, 0.091, 0.078, 0.031]",False,False
+mlm_xlmr,en,Water boils at 100 degrees [MASK].,celsius,"['celsius', 'c', '.', 'f', ',']","[0.335, 0.328, 0.135, 0.077, 0.012]",True,True
+mlm_xlmr,en,BERT is a language [MASK].,model,"['of', 'for', 'string', 'in', 'word']","[0.264, 0.156, 0.135, 0.075, 0.074]",False,False
+mlm_xlmr,en,She opened the door and [MASK] inside.,walked,"['went', 'walked', 'came', 'looked', 'moved']","[0.496, 0.416, 0.027, 0.009, 0.008]",False,True
+mlm_xlmr,en,The sun rises in the [MASK].,east,"['morning', 'evening', 'sky', 'afternoon', 'night']","[0.299, 0.149, 0.1, 0.087, 0.042]",False,False
+mlm_xlmr,en,Machine learning is a branch of artificial [MASK].,intelligence,"['learning', 'language', 'knowledge', 'thinking', 'technology']","[0.47, 0.04, 0.038, 0.037, 0.032]",False,False
+mlm_distil,pl,Warszawa jest stolicą [MASK].,polski,"['warszawy', 'miasta', 'kraju', 'január', 'powiatu']","[0.123, 0.074, 0.059, 0.052, 0.04]",False,False
+mlm_distil,pl,Kraków leży nad rzeką [MASK].,wisłą,"['warszawa', '358', 'warszawy', 'oder', 'wrocław']","[0.029, 0.019, 0.018, 0.016, 0.012]",False,False
+mlm_distil,pl,Woda wrze w temperaturze 100 stopni [MASK].,celsjusza,"['wody', 'ziemi', 'pracy', 'ludzi', 'ciała']","[0.298, 0.104, 0.04, 0.025, 0.024]",False,False
+mlm_distil,pl,Mikołaj Kopernik był polskim [MASK].,astronomem,"['iem', 'synem', 'tự', 'm', 'em']","[0.324, 0.073, 0.043, 0.028, 0.027]",False,False
+mlm_distil,pl,W lecie jest bardzo [MASK].,gorąco,"['dobre', 'znany', '익', 'znana', 'wiele']","[0.105, 0.093, 0.073, 0.059, 0.044]",False,False
+mlm_distil,pl,Python to popularny język [MASK].,programowania,"['python', 'php', 'www', 'pascal', '勅']","[0.681, 0.084, 0.008, 0.006, 0.005]",False,False
+mlm_distil,pl,Pies jest najlepszym przyjacielem [MASK].,człowieka,"['zespołu', 'rodziny', 'szkoły', 'grupy', 'ojca']","[0.09, 0.065, 0.035, 0.032, 0.03]",False,False
+mlm_distil,pl,Sztuczna inteligencja zmienia [MASK].,świat,"['ła', 'sie', 'tzw', 'się', 'ludzi']","[0.063, 0.043, 0.042, 0.036, 0.031]",False,False
+mlm_distil,en,Paris is the capital of [MASK].,france,"['france', 'belgium', 'europe', 'paris', 'luxembourg']","[0.843, 0.01, 0.01, 0.009, 0.008]",True,True
+mlm_distil,en,The cat sat on the [MASK].,mat,"['roof', 'ground', 'floor', 'wall', 'top']","[0.055, 0.05, 0.045, 0.026, 0.017]",False,False
+mlm_distil,en,Water boils at 100 degrees [MASK].,celsius,"['pressure', 'below', 'celsius', 'above', 'each']","[0.09, 0.066, 0.06, 0.053, 0.04]",False,True
+mlm_distil,en,BERT is a language [MASK].,model,"['language', 'code', 'station', 'dictionary', 'expression']","[0.155, 0.053, 0.019, 0.015, 0.013]",False,False
+mlm_distil,en,She opened the door and [MASK] inside.,walked,"['stayed', 'went', 'looked', 'came', 'closed']","[0.067, 0.059, 0.042, 0.034, 0.027]",False,False
+mlm_distil,en,The sun rises in the [MASK].,east,"['sky', 'sun', 'valley', 'morning', 'spring']","[0.094, 0.073, 0.038, 0.036, 0.033]",False,False
+mlm_distil,en,Machine learning is a branch of artificial [MASK].,intelligence,"['intelligence', 'learning', 'psychology', 'science', 'philosophy']","[0.69, 0.184, 0.019, 0.012, 0.004]",True,True

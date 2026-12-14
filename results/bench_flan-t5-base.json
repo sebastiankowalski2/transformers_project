@@ -1,0 +1,16 @@
+{
+ "model": "flan-t5-base",
+ "arch": "Encoder–Decoder",
+ "params_M": 247.577856,
+ "load_s": 7.671855200082064,
+ "ram_after_load_mb": 1103.390625,
+ "threads": 2,
+ "device": "cpu",
+ "latency_s": 3.8758058067100745,
+ "ttft_ms": 185.44710663457712,
+ "tokens_per_s": 16.555291752012764,
+ "tokens_per_s_decode": 17.110292555866376,
+ "gen_tokens": 64,
+ "ram_peak_mb": 1415.09375,
+ "disk_mb": 944.4683465957642
+}

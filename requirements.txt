@@ -1,0 +1,14 @@
+torch>=2.1
+transformers>=4.44
+sentencepiece
+protobuf
+accelerate
+numpy
+pandas
+matplotlib
+seaborn
+psutil
+sacrebleu
+tabulate
+# opcjonalnie (interaktywna wizualizacja attention):
+# bertviz

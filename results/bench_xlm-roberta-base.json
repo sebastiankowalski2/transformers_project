@@ -1,0 +1,13 @@
+{
+ "model": "xlm-roberta-base",
+ "arch": "Encoder-only",
+ "params_M": 278.043648,
+ "load_s": 10.889201699756086,
+ "ram_after_load_mb": 1492.81640625,
+ "threads": 2,
+ "device": "cpu",
+ "latency_s": 0.08425884073194875,
+ "input_tokens_per_s": 227.96816531621275,
+ "ram_peak_mb": 1797.96484375,
+ "disk_mb": 1060.6745414733887
+}

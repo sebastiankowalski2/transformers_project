@@ -1,0 +1,4 @@
+system,BLEU,chrF
+nllb EN→PL,58.3,79.97
+nllb PL→EN,68.11,82.46
+marian PL→EN,59.04,78.57

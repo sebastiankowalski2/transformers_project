@@ -1,0 +1,91 @@
+system,lang,question,prediction,gold,EM,F1,time_s
+Encoder-only (xlm-r squad2),pl,Kto stworzył język Python?,Guido van Rossuma,Guido van Rossum | Guido van Rossuma,1.0,1.0,0.11227740021422505
+Encoder-only (xlm-r squad2),pl,Jak długa jest Wisła?,około 1047 kilometrów,1047 kilometrów | około 1047 kilometrów,1.0,1.0,0.11499979998916388
+Encoder-only (xlm-r squad2),pl,W którym mieście urodził się Mikołaj Kopernik?,Toruniu,w Toruniu | Toruniu | Toruń,1.0,1.0,0.10273470031097531
+Encoder-only (xlm-r squad2),pl,Kiedy urodził się Kopernik?,1473,1473 | w 1473 roku | 1473 roku,1.0,1.0,0.1326826000586152
+Encoder-only (xlm-r squad2),pl,W którym roku założono Politechnikę Krakowską?,1945,1945 | w 1945 roku | 1945 roku,1.0,1.0,0.1052084001712501
+Encoder-only (xlm-r squad2),pl,Jaka architektura spopularyzowała mechanizm self-attention?,Transformer,Transformer | architekturę Transformer | przez architekturę Transformer,1.0,1.0,0.21561749977990985
+Encoder-only (xlm-r squad2),pl,Gdzie zmarł Fryderyk Chopin?,Paryżu,w Paryżu | Paryżu | Paryż,1.0,1.0,0.1133192996494472
+Encoder-only (xlm-r squad2),pl,Który szczyt jest najwyższy w polskich Tatrach?,Rysy,Rysy,1.0,1.0,0.16074040019884706
+Encoder-only (xlm-r squad2),pl,Do czego świetnie nadaje się GPU?,trenowania sieci neuronowych,do trenowania sieci neuronowych | trenowania sieci neuronowych,1.0,1.0,0.2992219002917409
+Encoder-only (xlm-r squad2),pl,Kto napisał „Pana Tadeusza”?,Adam Mickiewicz,Adam Mickiewicz,1.0,1.0,0.10973879974335432
+Encoder-only (xlm-r squad2),pl,Ile trwa jeden obrót Ziemi wokół własnej osi?,około 24 godzin,24 godzin | około 24 godzin,1.0,1.0,0.11499719973653555
+Encoder-only (xlm-r squad2),pl,Kogo pokonały wojska polsko-litewskie pod Grunwaldem?,zakon krzyżacki,zakon krzyżacki | krzyżaków,1.0,1.0,0.14517660019919276
+Encoder-only (xlm-r squad2),pl,Przez kogo została opracowana biblioteka PyTorch?,zespół Facebook AI Research,Facebook AI Research | zespół Facebook AI Research | przez zespół Facebook AI Research,1.0,1.0,0.11651570023968816
+Encoder-only (xlm-r squad2),pl,Do jakiego miasta przeniesiono stolicę Polski?,Warszawy,Warszawy | do Warszawy | Warszawa,1.0,1.0,0.271836300380528
+Encoder-only (xlm-r squad2),pl,W którym roku Maria Skłodowska-Curie otrzymała Nagrodę Nobla z chemii?,1911,1911 | w 1911 roku | 1911 roku,1.0,1.0,0.1335835000500083
+Encoder-only (xlm-r squad2),en,In which year was the Transformer architecture introduced?,2017,2017 | in 2017,1.0,1.0,0.14944779966026545
+Encoder-only (xlm-r squad2),en,Which company's researchers introduced the Transformer?,Google,Google,1.0,1.0,0.10551950009539723
+Encoder-only (xlm-r squad2),en,How is BERT pretrained?,encoder-only model pretrained with masked language modeling,masked language modeling | with masked language modeling,0.0,0.7272727272727273,0.10363000025972724
+Encoder-only (xlm-r squad2),en,How tall is the Eiffel Tower?,330 metres tall,330 metres | 330 metres tall,1.0,1.0,0.09736880008131266
+Encoder-only (xlm-r squad2),en,Where was Marie Curie born?,Warsaw,Warsaw | in Warsaw,1.0,1.0,0.1143410000950098
+Encoder-only (xlm-r squad2),en,Which mountain is the highest above sea level?,Mount Everest,Mount Everest | Everest,1.0,1.0,0.09253549994900823
+Encoder-only (xlm-r squad2),en,How many parameters does the largest GPT-2 have?,1.5 billion,1.5 billion | 1.5 billion parameters,1.0,1.0,0.12261050008237362
+Encoder-only (xlm-r squad2),en,In which country is most of the Amazon rainforest located?,Brazil,Brazil | in Brazil,1.0,1.0,0.12955289985984564
+Encoder-only (xlm-r squad2),en,At what temperature does water boil at sea level?,100 degrees Celsius,100 degrees Celsius,1.0,1.0,0.1549957999959588
+Encoder-only (xlm-r squad2),en,Who created the Linux kernel?,Linus Torvalds,Linus Torvalds,1.0,1.0,0.09569770004600286
+Encoder-only (xlm-r squad2),en,What version control system did Linus Torvalds create?,Git,Git | the Git version control system | Git version control system,1.0,1.0,0.15468259993940592
+Encoder-only (xlm-r squad2),en,How does T5 treat every NLP task?,as a text-to-text problem,as a text-to-text problem | text-to-text problem,1.0,1.0,0.14987680036574602
+Encoder-only (xlm-r squad2),en,What is the capital of Japan?,Tokyo,Tokyo,1.0,1.0,0.08523589977994561
+Encoder-only (xlm-r squad2),en,What does the KV cache store?,the key and value tensors of previous tokens,the key and value tensors of previous tokens | key and value tensors of previous tokens | key and value tensors,1.0,1.0,0.11159260012209415
+Encoder-only (xlm-r squad2),en,In what year was Hugging Face founded?,2016.,2016 | in 2016,1.0,1.0,0.09793400019407272
+Decoder-only (Qwen2.5-0.5B),pl,Kto stworzył język Python?,Guido van Rossum,Guido van Rossum | Guido van Rossuma,1.0,1.0,10.431438500061631
+Decoder-only (Qwen2.5-0.5B),pl,Jak długa jest Wisła?,1047 kilometrów,1047 kilometrów | około 1047 kilometrów,1.0,1.0,9.712503800168633
+Decoder-only (Qwen2.5-0.5B),pl,W którym mieście urodził się Mikołaj Kopernik?,Toruniu,w Toruniu | Toruniu | Toruń,1.0,1.0,9.983644699677825
+Decoder-only (Qwen2.5-0.5B),pl,Kiedy urodził się Kopernik?,1473,1473 | w 1473 roku | 1473 roku,1.0,1.0,9.245600200258195
+Decoder-only (Qwen2.5-0.5B),pl,W którym roku założono Politechnikę Krakowską?,1945,1945 | w 1945 roku | 1945 roku,1.0,1.0,9.773188199847937
+Decoder-only (Qwen2.5-0.5B),pl,Jaka architektura spopularyzowała mechanizm self-attention?,Transformer,Transformer | architekturę Transformer | przez architekturę Transformer,1.0,1.0,11.812296299729496
+Decoder-only (Qwen2.5-0.5B),pl,Gdzie zmarł Fryderyk Chopin?,Paryżu,w Paryżu | Paryżu | Paryż,1.0,1.0,10.198224000167102
+Decoder-only (Qwen2.5-0.5B),pl,Który szczyt jest najwyższy w polskich Tatrach?,Rysy,Rysy,1.0,1.0,11.098197199869901
+Decoder-only (Qwen2.5-0.5B),pl,Do czego świetnie nadaje się GPU?,trenowania sieci neuronowych,do trenowania sieci neuronowych | trenowania sieci neuronowych,1.0,1.0,11.350231199990958
+Decoder-only (Qwen2.5-0.5B),pl,Kto napisał „Pana Tadeusza”?,Adam Mickiewicz,Adam Mickiewicz,1.0,1.0,9.3471309999004
+Decoder-only (Qwen2.5-0.5B),pl,Ile trwa jeden obrót Ziemi wokół własnej osi?,24 godzin,24 godzin | około 24 godzin,1.0,1.0,10.492193799931556
+Decoder-only (Qwen2.5-0.5B),pl,Kogo pokonały wojska polsko-litewskie pod Grunwaldem?,Polacy,zakon krzyżacki | krzyżaków,0.0,0.0,11.146862300112844
+Decoder-only (Qwen2.5-0.5B),pl,Przez kogo została opracowana biblioteka PyTorch?,zespół Facebook AI Research,Facebook AI Research | zespół Facebook AI Research | przez zespół Facebook AI Research,1.0,1.0,10.8644391996786
+Decoder-only (Qwen2.5-0.5B),pl,Do jakiego miasta przeniesiono stolicę Polski?,Kraków,Warszawy | do Warszawy | Warszawa,0.0,0.0,9.548603700008243
+Decoder-only (Qwen2.5-0.5B),pl,W którym roku Maria Skłodowska-Curie otrzymała Nagrodę Nobla z chemii?,1911,1911 | w 1911 roku | 1911 roku,1.0,1.0,11.313870099838823
+Decoder-only (Qwen2.5-0.5B),en,In which year was the Transformer architecture introduced?,2017,2017 | in 2017,1.0,1.0,8.00310039985925
+Decoder-only (Qwen2.5-0.5B),en,Which company's researchers introduced the Transformer?,Google,Google,1.0,1.0,7.630842400249094
+Decoder-only (Qwen2.5-0.5B),en,How is BERT pretrained?,masked language modeling,masked language modeling | with masked language modeling,1.0,1.0,7.431949300225824
+Decoder-only (Qwen2.5-0.5B),en,How tall is the Eiffel Tower?,330 metres,330 metres | 330 metres tall,1.0,1.0,8.60247729998082
+Decoder-only (Qwen2.5-0.5B),en,Where was Marie Curie born?,Warsaw,Warsaw | in Warsaw,1.0,1.0,8.157248800154775
+Decoder-only (Qwen2.5-0.5B),en,Which mountain is the highest above sea level?,Mount Everest,Mount Everest | Everest,1.0,1.0,7.616758199874312
+Decoder-only (Qwen2.5-0.5B),en,How many parameters does the largest GPT-2 have?,1.5 billion,1.5 billion | 1.5 billion parameters,1.0,1.0,9.32122019957751
+Decoder-only (Qwen2.5-0.5B),en,In which country is most of the Amazon rainforest located?,Brazil,Brazil | in Brazil,1.0,1.0,7.2530807997100055
+Decoder-only (Qwen2.5-0.5B),en,At what temperature does water boil at sea level?,100 degrees Celsius,100 degrees Celsius,1.0,1.0,8.382205700036138
+Decoder-only (Qwen2.5-0.5B),en,Who created the Linux kernel?,Linus Torvalds,Linus Torvalds,1.0,1.0,8.125719899777323
+Decoder-only (Qwen2.5-0.5B),en,What version control system did Linus Torvalds create?,Git,Git | the Git version control system | Git version control system,1.0,1.0,8.440882099792361
+Decoder-only (Qwen2.5-0.5B),en,How does T5 treat every NLP task?,as a text-to-text problem,as a text-to-text problem | text-to-text problem,1.0,1.0,8.512600800022483
+Decoder-only (Qwen2.5-0.5B),en,What is the capital of Japan?,Tokyo,Tokyo,1.0,1.0,6.871275099925697
+Decoder-only (Qwen2.5-0.5B),en,What does the KV cache store?,The KV cache stores the key and value tensors of previous tokens,the key and value tensors of previous tokens | key and value tensors of previous tokens | key and value tensors,0.0,0.8235294117647058,9.028907000087202
+Decoder-only (Qwen2.5-0.5B),en,In what year was Hugging Face founded?,2016,2016 | in 2016,1.0,1.0,7.746306200046092
+Encoder–Decoder (FLAN-T5),pl,Kto stworzył język Python?,Guido van Rossuma,Guido van Rossum | Guido van Rossuma,1.0,1.0,0.7253806996159256
+Encoder–Decoder (FLAN-T5),pl,Jak długa jest Wisła?,Polski,1047 kilometrów | około 1047 kilometrów,0.0,0.0,0.46172499982640147
+Encoder–Decoder (FLAN-T5),pl,W którym mieście urodził się Mikołaj Kopernik?,Toruniu,w Toruniu | Toruniu | Toruń,1.0,1.0,0.5019417000003159
+Encoder–Decoder (FLAN-T5),pl,Kiedy urodził się Kopernik?,w Toruniu,1473 | w 1473 roku | 1473 roku,0.0,0.4,0.6087483000010252
+Encoder–Decoder (FLAN-T5),pl,W którym roku założono Politechnikę Krakowską?,1945,1945 | w 1945 roku | 1945 roku,1.0,1.0,0.3599495002999902
+Encoder–Decoder (FLAN-T5),pl,Jaka architektura spopularyzowała mechanizm self-attention?,Transformer,Transformer | architekturę Transformer | przez architekturę Transformer,1.0,1.0,0.46760449977591634
+Encoder–Decoder (FLAN-T5),pl,Gdzie zmarł Fryderyk Chopin?,w Paryu,w Paryżu | Paryżu | Paryż,0.0,0.5,0.5641826000064611
+Encoder–Decoder (FLAN-T5),pl,Który szczyt jest najwyższy w polskich Tatrach?,Rysy,Rysy,1.0,1.0,0.549409800209105
+Encoder–Decoder (FLAN-T5),pl,Do czego świetnie nadaje się GPU?,trenowania sieci neuronowych,do trenowania sieci neuronowych | trenowania sieci neuronowych,1.0,1.0,0.7835448002442718
+Encoder–Decoder (FLAN-T5),pl,Kto napisał „Pana Tadeusza”?,Adam Mickiewicz,Adam Mickiewicz,1.0,1.0,0.734667600132525
+Encoder–Decoder (FLAN-T5),pl,Ile trwa jeden obrót Ziemi wokół własnej osi?,24 godzin,24 godzin | około 24 godzin,1.0,1.0,0.5729986997321248
+Encoder–Decoder (FLAN-T5),pl,Kogo pokonały wojska polsko-litewskie pod Grunwaldem?,w niej zakon krzyacki,zakon krzyżacki | krzyżaków,0.0,0.3333333333333333,1.2367342999204993
+Encoder–Decoder (FLAN-T5),pl,Przez kogo została opracowana biblioteka PyTorch?,przez zespó Facebook AI Research,Facebook AI Research | zespół Facebook AI Research | przez zespół Facebook AI Research,0.0,0.8000000000000002,1.0922603998333216
+Encoder–Decoder (FLAN-T5),pl,Do jakiego miasta przeniesiono stolicę Polski?,Warszawy,Warszawy | do Warszawy | Warszawa,1.0,1.0,0.529260799754411
+Encoder–Decoder (FLAN-T5),pl,W którym roku Maria Skłodowska-Curie otrzymała Nagrodę Nobla z chemii?,1911,1911 | w 1911 roku | 1911 roku,1.0,1.0,0.37512729968875647
+Encoder–Decoder (FLAN-T5),en,In which year was the Transformer architecture introduced?,2017,2017 | in 2017,1.0,1.0,0.27178609976544976
+Encoder–Decoder (FLAN-T5),en,Which company's researchers introduced the Transformer?,Google,Google,1.0,1.0,0.2835325999185443
+Encoder–Decoder (FLAN-T5),en,How is BERT pretrained?,masked language modeling,masked language modeling | with masked language modeling,1.0,1.0,0.5446294001303613
+Encoder–Decoder (FLAN-T5),en,How tall is the Eiffel Tower?,330 metres,330 metres | 330 metres tall,1.0,1.0,0.44579969998449087
+Encoder–Decoder (FLAN-T5),en,Where was Marie Curie born?,Warsaw,Warsaw | in Warsaw,1.0,1.0,0.34933830006048083
+Encoder–Decoder (FLAN-T5),en,Which mountain is the highest above sea level?,Mount Everest,Mount Everest | Everest,1.0,1.0,0.4189551002345979
+Encoder–Decoder (FLAN-T5),en,How many parameters does the largest GPT-2 have?,1.5 billion,1.5 billion | 1.5 billion parameters,1.0,1.0,0.3392059998586774
+Encoder–Decoder (FLAN-T5),en,In which country is most of the Amazon rainforest located?,Brazil,Brazil | in Brazil,1.0,1.0,0.2570798001252115
+Encoder–Decoder (FLAN-T5),en,At what temperature does water boil at sea level?,100 degrees Celsius,100 degrees Celsius,1.0,1.0,0.4063802999444306
+Encoder–Decoder (FLAN-T5),en,Who created the Linux kernel?,Linus Torvalds,Linus Torvalds,1.0,1.0,0.6173666999675333
+Encoder–Decoder (FLAN-T5),en,What version control system did Linus Torvalds create?,Git,Git | the Git version control system | Git version control system,1.0,1.0,0.33992210030555725
+Encoder–Decoder (FLAN-T5),en,How does T5 treat every NLP task?,text-to-text,as a text-to-text problem | text-to-text problem,0.0,0.6666666666666666,0.49240180011838675
+Encoder–Decoder (FLAN-T5),en,What is the capital of Japan?,Tokyo,Tokyo,1.0,1.0,0.2321820999495685
+Encoder–Decoder (FLAN-T5),en,What does the KV cache store?,key and value tensors of previous tokens,the key and value tensors of previous tokens | key and value tensors of previous tokens | key and value tensors,1.0,1.0,0.875887000001967
+Encoder–Decoder (FLAN-T5),en,In what year was Hugging Face founded?,2016,2016 | in 2016,1.0,1.0,0.28803229983896017

@@ -1,0 +1,42 @@
+lang,question,answer,keyword_hit
+pl,Czym jest mechanizm self-attention?,"Mechanizm self-attention to proces, który umożliwia tworzenie nowych interakcji między elementami danych, które są przekazywane przez procesy inteligencji.",0.3333333333333333
+pl,Kto napisał „Pana Tadeusza”?,"Pana Tadeusza napisał ""Pana Tadeusza"" w 1920 roku.",0.0
+pl,Jaka jest stolica Francji?,Stolica Francji to Stokholm.,0.0
+pl,Ile wynosi pierwiastek kwadratowy z 144?,Pierwiastek kwadratowy z 144 wynosi 12.,1.0
+pl,W którym roku rozpoczęła się II wojna światowa?,"Istnieje wiele różnych versionów tego pytania, ale najbardziej poprawne jest odpowiedź:
+
+II wojna światowa rozpoczęła się w roku 1939.
+
+Oto wyjaśnienie:
+
+1. W 1939 roku, 10 września,成立了国际联盟。
+
+2. W 1939 roku, 11 września,成立了联合国。
+
+3. W 1939 roku, 12 września,成立了国际联盟。
+
+4. W 1939 roku, 13 września,成立了联合国。
+
+5. W 1939 roku, 14 września,成立了国际联盟。
+
+6. W 1939 roku",1.0
+pl,Co to jest fotosynteza?,"Fotosynteza to proces, w którym wyróżnia się między innymi:
+
+1. Wysokiej jakości fotografie
+2. Wysokiej jakości tekstura
+3. Wysokiej jakości kolorowanie
+4. Wysokiej jakości ruch
+5. Wysokiej jakości ruch wody
+6. Wysokiej jakości ruch wody w zimie
+7. Wysokiej jakości ruch wody w latach
+8. Wysokiej jakości ruch wody w latach i w latach z lądami
+9. Wysokiej jakości ruch wody w latach i w latach z",0.0
+pl,Jak nazywa się najdłuższa rzeka w Polsce?,Najdłuższa rzeka w Polsce to Warta.,0.0
+pl,"Wyjaśnij, czym jest sieć neuronowa.","Sieć neuronowa to system, który zawiera kilka neuronów, które są złożone z zmiennych neuronowych. W celu przetwarzania informacji, sieć neuronowa używa sieci neuronowych, które są złożone z zmiennych neuronowych, aby przetwarzanie informacji.",0.3333333333333333
+pl,Kto odkrył polon i rad?,Odkrył polon i rad Jan Kowalski.,0.0
+en,What is the difference between a list and a tuple in Python?,"The main difference between a list and a tuple in Python is that a list is an ordered collection of items, while a tuple is an ordered collection of items that are immutable.",1.0
+en,Who wrote Hamlet?,William Shakespeare wrote Hamlet.,1.0
+en,What is the capital of Australia?,Sydney,0.0
+en,Explain what a transformer model is in one paragraph.,"A transformer model is a type of neural network architecture designed to process and analyze large amounts of sequential data, such as text, speech, or time-series data. It is particularly effective for tasks that require understanding and generating sequences, such as language translation, text summarization, and natural language processing. The transformer model is based on the transformer architecture, which is a type of recurrent neural network that allows for efficient parallel processing of sequences. The model consists of multiple self-attention layers that enable it to capture the context of the input sequence, leading to improved performance in tasks that require understanding and generating sequences.",1.0
+en,What is the boiling point of water at sea level in Celsius?,The boiling point of water at sea level is 100 degrees Celsius.,1.0
+en,Who painted the Mona Lisa?,Leonardo da Vinci painted the Mona Lisa.,1.0

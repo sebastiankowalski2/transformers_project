@@ -1,0 +1,13 @@
+pair,sentence,target,layer,top_attended,focus_mass,entropy
+zamek,Zwiedziliśmy zabytkowy zamek.,zamek,2,"['dziliśmy', '.', '</s>', 'zabytkowy']",0.815,0.836
+zamek,Zwiedziliśmy zabytkowy zamek.,zamek,9,"['dziliśmy', '</s>', 'zamek', '.']",0.69,1.036
+zamek,Mechanik wymienił uszkodzony zamek.,zamek,2,"['nik', '.', '</s>', 'uszkodzony']",0.819,0.92
+zamek,Mechanik wymienił uszkodzony zamek.,zamek,9,"['nik', '</s>', 'zamek', '.']",0.66,1.224
+album_ksiazka,Anna kupiła książkę i album. Otworzyła go.,go,2,"['kupiła', '.', 'tworzyła', '.']",0.016,1.28
+album_ksiazka,Anna kupiła książkę i album. Otworzyła go.,go,9,"['kupiła', '</s>', 'album', 'O']",0.173,1.909
+album_ksiazka,Anna kupiła album i książkę. Otworzyła ją.,ją,2,"['kupiła', '.', 'tworzyła', '.']",0.016,1.358
+album_ksiazka,Anna kupiła album i książkę. Otworzyła ją.,ją,9,"['kupiła', '</s>', 'książkę', 'O']",0.183,1.966
+mysz,Mysz komputerowa przestała reagować na kliknięcia.,Mysz,2,"['sz', 'komputerowa', '<s>', '</s>']",0.064,0.924
+mysz,Mysz komputerowa przestała reagować na kliknięcia.,Mysz,9,"['sz', '</s>', '.', 'komputerowa']",0.044,1.233
+mysz,Mysz polna zjadła ziarno w stodole.,Mysz,2,"['sz', 'pol', '<s>', '</s>']",0.091,1.028
+mysz,Mysz polna zjadła ziarno w stodole.,Mysz,9,"['sz', '</s>', '.', '<s>']",0.065,1.356

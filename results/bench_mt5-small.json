@@ -1,0 +1,16 @@
+{
+ "model": "mt5-small",
+ "arch": "Encoder–Decoder",
+ "params_M": 300.176768,
+ "load_s": 7.992967600002885,
+ "ram_after_load_mb": 820.3046875,
+ "threads": 2,
+ "device": "cpu",
+ "latency_s": 4.411292106689264,
+ "ttft_ms": 104.40428666770458,
+ "tokens_per_s": 14.515198291224294,
+ "tokens_per_s_decode": 14.63527921420328,
+ "gen_tokens": 64,
+ "ram_peak_mb": 1789.86328125,
+ "disk_mb": 1145.1058359146118
+}

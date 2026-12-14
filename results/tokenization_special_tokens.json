@@ -1,0 +1,111 @@
+{
+ "herbert-base": {
+  "klasa": "HerbertTokenizer",
+  "vocab": 50000,
+  "tokeny_specjalne": {
+   "bos_token": "<s>",
+   "unk_token": "<unk>",
+   "sep_token": "</s>",
+   "pad_token": "<pad>",
+   "cls_token": "<s>",
+   "mask_token": "<mask>"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "<s>",
+   "a</w>",
+   "</s>"
+  ]
+ },
+ "xlm-roberta-base": {
+  "klasa": "XLMRobertaTokenizer",
+  "vocab": 250002,
+  "tokeny_specjalne": {
+   "bos_token": "<s>",
+   "eos_token": "</s>",
+   "unk_token": "<unk>",
+   "sep_token": "</s>",
+   "pad_token": "<pad>",
+   "cls_token": "<s>",
+   "mask_token": "<mask>"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "<s>",
+   "▁a",
+   "</s>"
+  ]
+ },
+ "distilbert-multi": {
+  "klasa": "BertTokenizer",
+  "vocab": 119547,
+  "tokeny_specjalne": {
+   "unk_token": "[UNK]",
+   "sep_token": "[SEP]",
+   "pad_token": "[PAD]",
+   "cls_token": "[CLS]",
+   "mask_token": "[MASK]"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "[CLS]",
+   "a",
+   "[SEP]"
+  ]
+ },
+ "qwen2.5-0.5b-instruct": {
+  "klasa": "Qwen2Tokenizer",
+  "vocab": 151665,
+  "tokeny_specjalne": {
+   "eos_token": "<|im_end|>",
+   "pad_token": "<|endoftext|>"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "a"
+  ]
+ },
+ "gpt2": {
+  "klasa": "GPT2Tokenizer",
+  "vocab": 50257,
+  "tokeny_specjalne": {
+   "bos_token": "<|endoftext|>",
+   "eos_token": "<|endoftext|>",
+   "unk_token": "<|endoftext|>"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "a"
+  ]
+ },
+ "flan-t5-base": {
+  "klasa": "T5Tokenizer",
+  "vocab": 32100,
+  "tokeny_specjalne": {
+   "eos_token": "</s>",
+   "unk_token": "<unk>",
+   "pad_token": "<pad>"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "▁",
+   "a",
+   "</s>"
+  ]
+ },
+ "mt5-small": {
+  "klasa": "T5Tokenizer",
+  "vocab": 250100,
+  "tokeny_specjalne": {
+   "eos_token": "</s>",
+   "unk_token": "<unk>",
+   "pad_token": "<pad>"
+  },
+  "n_additional_special": 0,
+  "dodawane_przy_kodowaniu('a')": [
+   "▁",
+   "a",
+   "</s>"
+  ]
+ }
+}

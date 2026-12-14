@@ -1,0 +1,606 @@
+config,prompt_id,sample,text,ocena_poprawnosc_jezykowa,ocena_spojnosc,ocena_merytoryka
+temperature=0.2,0,0,"Mechanizm uwagi w modelach Transformer jest bardzo kluczowym elementem, który jest używany w wielu modelach naturalistycznych, takich jak RNN (Recurrent Neural Network) i LSTM (Long Short-Term Memory). W tym celu modeli są tworzone w formie ""layer"", w których są wykorzystywane różne funkcje, które są używane do przetwarzania danych i przepisania wynik",,,
+temperature=0.2,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pomaga w rozwiązywaniu problemów, które mogą wystąpić w procesie naturalnym, takich jak rozpoznawanie i interpretowanie tekstu. W tym celu modeli Transformer używają wielu technologii, takich jak:
+
+1. **Attention Mechanism**: To jest proces, który sprawdza, jak wiele elementów tekstu są",,,
+temperature=0.2,0,2,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który jest używany do tworzenia inteligencji naturalnej. W tym celu modeli Transformer używają procesu uwagi, który jest wskazany na wskazówki, które są używane do przetwarzania danych. W celu tworzenia inteligencji naturalnej, modeli Transformer są zastosowane do tworzenia inteligencji naturalnej",,,
+temperature=0.2,1,0,"""Pan Tadeusza"" jest wydano przez Polskiego Towarzystwa Zameków (PTZ) w roku 1974. W tym roku utwor został wydany w serwisie internetowym Polskiego Towarzystwa Zameków.",,,
+temperature=0.2,1,1,"""Pan Tadeusza"" jest znany jako ""The Last of the Mohicans"" (Wielu Złotych), a nie ""Pana Tadeusza"". W tym przypadku utwor został wydany w roku 1771 roku.",,,
+temperature=0.2,1,2,"Oto kilka informacji o tym, jak to pytanie może być odpowiednie:
+
+1. ""Pana Tadeusza"" to tytuł wydania pierwszego pisemnego utworu, który utworzył Franciszek Tadeuszek, zainteresowany przez historię Polski i jego historii.
+
+2. Franciszek Tadeuszek utworzył pierwszy pisemny utwor w 1846 roku.
+
+3. W tym ut",,,
+temperature=0.2,2,0,"Witam, świecie! Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który nie jest wspaniałym, bobił się ognia. Wszystko, co go robi, jest nieco nieznaczne. Wszystko, co robi, jest nieco nieznaczne. Wszystko, co robi, jest nieco nieznaczne. Wszyst",,,
+temperature=0.2,2,1,"Wartość, że smok boi się ognia, jest bardzo skomplikowana i niezwykle skuteczna. Smok, który boi się ognia, może być skutkiem zbyt wielu problemów, takich jak zbyt dużo gęstości, zbyt dużo niezrozumienności, zbyt dużo niezrozumienności, zbyt dużo niezrozumienności",,,
+temperature=0.2,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który nie jest wspaniałym, bobił się ognia. W swoim życiu jest to, co najmniej jedno z najbardziej niebezpiecznych rzeczy. Smok jest zbyt cierpliwy, aby być wspaniałym, ale nie jest tak cierpliwy, aby być bezpieczny.",,,
+temperature=0.2,3,0,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they are trained on.
+
+Supervised Learning:
+In supervised learning, the algorithm is trained on a labeled dataset, which means that the data has been divided into two groups: a training set and a test set. The training set is used to train the algorithm, while the test set is used to evaluate its performance. The algorithm",,,
+temperature=0.2,3,1,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they are trained on.
+
+Supervised Learning:
+In supervised learning, the algorithm is trained on a labeled dataset, which means that the data has been divided into training and testing sets, and the algorithm is trained on the training set to learn the patterns and relationships between the input features and the output labels. The algorithm then uses the",,,
+temperature=0.2,3,2,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they are trained on.
+
+Supervised learning involves training a model on a labeled dataset, where the input data (features) and the corresponding output data (labels) are provided. The model learns to map the input data to the output data based on the labeled data. The goal of supervised learning is to predict the output data based",,,
+temperature=0.2,4,0,"The door slowly opened, revealing a room filled with the soft, warm glow of the sun. The room was spacious and inviting, with a cozy fireplace in the center, and a large, comfortable sofa with a plush armchair at one end. The walls were adorned with a variety of paintings and sculptures, adding to the warm and inviting atmosphere. The floor was carpeted with a soft, plush material, and there were several chairs scattered around the room, each with a book or a newspaper on them",,,
+temperature=0.2,4,1,"The door slowly opened and a warm, welcoming light filtered through the cracks, casting a soft glow over the room. The air was filled with the scent of freshly baked bread and the aroma of freshly brewed coffee. The person inside was a woman, her face framed by a soft, flowing veil that hid her features. She was dressed in a simple, elegant gown that matched the room's decor, and her hair was tied back in a loose, flowing bun. She had a kind, gentle demeanor and",,,
+temperature=0.2,4,2,"The door slowly opened and a warm, welcoming light filtered through the cracks, casting a soft glow over the room. The air was filled with the scent of freshly baked bread and the aroma of freshly brewed coffee. The room was cozy and inviting, with a soft, wooden floor and a cozy fireplace that added warmth to the space. The walls were painted in a soft, pastel color, with a few scattered books and a few old, worn-out furniture pieces scattered around. The room was perfect for",,,
+temperature=0.7,0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i poprawić zmiennoprzecinkowe w modelach, które są wykorzystywane do rozpoznawania i analizowania danych. Warto zapisać, że tego mechanizmu nie jest w pełni zrozumieni, ale jest to prawdziwa kwestia, której wymaga się zrozumienia i roz",,,
+temperature=0.7,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na utratę czasu i efektywność w przewidywaniu i interpretacji danych. Zawsze powinien być uwzględniony, ale może być również włączone w certainie przypadkach. Zamiast tego, aby opowiedzieć kilka zdaniach o tym, jak to działa, mogę wymien",,,
+temperature=0.7,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, szczególnie w innych ekspertach języków naturalnych, ale także w innych spektrach. W ramach mechanizmu uwagi w modelach Transformer wykorzystuje się komputerowy proces przestrzenowy, który pomaga w rozpoznawaniu i wykorzystaniu krytyki (w tym kryterium optymal",,,
+temperature=0.7,1,0,"""Pan Tadeusza"" jest odkrytym pisemem, który utworzono przez Hiszpanskiej akademii nauk i poświęcił się wiedzy ziemskiej. Niektóre osoby, które mogłyby być znane odpowiednio za to, które utworzył, to:
+
+1. Włoski: Oto kilka znanych narodów, które mogłyby być odpowiednio za",,,
+temperature=0.7,1,1,"""Pan Tadeusza"" jest znane jako wydanie filozoficzne z 1899 roku. W tym wydaniu zapisano przez Francisza Tadeusza Kowalskiego (1849-1904). W 1899 roku Kowalski utwor zapisany ""Pan Tadeusza"" został wydany przez Wielkopolskiej Akademii Powszechnych N",,,
+temperature=0.7,1,2,"Oto kilka informacji na temat tego, jak to pytanie polega:
+
+1. ""Pana Tadeusza"" to nie tylko unikalny tytuł, ale także tytuł autora i czasu wydania.
+
+2. Twój pytanie polega na tym, że ""Pana Tadeusza"" jest unikalnym tytułem, który został utworzony przez Francisza Tadeusza, który był autorem tego pisownika.
+
+3.",,,
+temperature=0.7,2,0,"Wszystko mi się nie wpadzie, ale powinieneś pomyśleć o smoku, który boi się ogniam. Może to być coś, co po prostu nie zawsze zachowuje się zgodnie z normami i prawem, może to być ochrona, rezerwacja, zbyt duża ilość kosztów, a może to coś innego. Nie mogę przynieść niestosowej",,,
+temperature=0.7,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W powietrzu śmiertelnego, na zewnątrz, smok zaczął boić się ogniem. Zawsze zaczynając od najgorszego, w pełni zanim zrozumiał, że to ognia, bo w końcu był tak zły, że nie mógł przestać się czuć, że",,,
+temperature=0.7,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić przed ogniem, może być niewielkie i czyste, ale do niego nie wychodzi to samo. Wszystko, co odwołuje się do smoku, zaczyna się boić, ale nie wspaniło się z ogniem. Wszystko, co odwoł",,,
+temperature=0.7,3,0,"Supervised and unsupervised learning are two different types of machine learning techniques used for data analysis and pattern recognition. Each has its own unique approach and applications.
+
+### Supervised Learning
+Supervised learning is a type of machine learning where the model is trained on a dataset with labeled examples. In supervised learning, the model learns to predict the output based on the input data. The labeled examples provide the model with the correct output, which is used to adjust the model's parameters to improve its performance.",,,
+temperature=0.7,3,1,"Sure, I'd be happy to explain the difference between supervised and unsupervised learning.
+
+Supervised Learning:
+Supervised learning is a type of machine learning where we have a labeled dataset. In this type of learning, the model is trained to learn a mapping from input data to output data. The model learns to make predictions based on the labeled data, and it uses the output data to adjust the model's parameters to improve its accuracy.
+
+Unsupervised Learning:
+Unsupervised learning is a type",,,
+temperature=0.7,3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Supervised learning is a type of machine learning where the model is trained on a labeled dataset, which contains both input and output data. The input data consists of features that the model can use to make predictions or classifications, while the output data contains the correct",,,
+temperature=0.7,4,0,"the light of dawn began to filter through the curtains, casting a soft, golden glow across the room. The air was crisp and fresh, carrying the scent of blooming flowers and the warm breath of the sun. The sound of birds chirping and the distant hum of a nearby street filled the air, creating a soothing melody that seemed to comfort the soul. The room was a sanctuary, a place where the world seemed to slow down, and the peace and tranquility were truly palpable. The",,,
+temperature=0.7,4,1,"...The door slowly opened, revealing a room filled with the soft glow of moonlight filtering through the windows. The room was cozy, with soft cushions and a fireplace that radiated warmth. A warm fire crackled beneath the old wooden table, and a small table set with some tea and some snacks was placed nearby. The aroma of tea and snacks filled the air, and the aroma of a familiar aroma wafted through the room, making the person inside feel comfortable and at home.
+
+The person",,,
+temperature=0.7,4,2,"The door slowly opened and a warm, familiar light filtered through the cracks. A soft, comforting sound echoed through the hallway, drawing the attention of the two travelers. They stepped forward cautiously, their eyes scanning the room for any sign of danger or intrusion. The room was dimly lit, with a small, comfortable sofa and a small desk by the window. The furniture was arranged in a simple, yet inviting manner, with a few comfortable armchairs and a comfortable chair placed against the window.",,,
+temperature=1.2,0,0,"Mechanizm uwagi w modelach Transformer zawiera wiele wymagań takie jak rozszerzenie typów danych z przekazaniem obserwacji, realizacja modelu, realizacja optymalizacji i usuniecie obserwacji. Oto kilka z tego mechanizmu:
+
+1. Rozszerzenie typów danych: W termófonowym modelach modeli jest to wymagać przyjmować kilka typ",,,
+temperature=1.2,0,1,"Mechanizm uwagi w modelach Transforam jest jednym z mostrowanych pojęć, który jest ważne w ich procesowaniu. Najlepszym terminem to ""Wyciągujami"". To to wyzwania, gdzie transporcie danych obrońcy, gdzie w pełni uwagi we zjawiskach w modelach Transforam. 
+
+Miejsce, gdzie jednym z obowiązków tego procesu jest",,,
+temperature=1.2,0,2,"Mechanizm uwagi w modelach Transformer stanowi część funkcji uczącej modelu. Taki proces sprawia kilka rzeczy:
+
+1. Zmiany na obiekty modelu:
+   - Wstawienie kontekstu lub kontekstów na obiekty klasy
+   - Konwersję znaczączego typu danych na inne
+   - Wstawianie kiektocharystyk
+
+2. Wybrane działania:",,,
+temperature=1.2,1,0,"""Pan Tadeusza"" została napisał przez Klaśna, która była znacznym wyzwaniementem nazjednoczeniowym przez niewielbowym przedśrodkowczy. Oto krótkie history wektora utworu:
+
+1. Wybór: Klaśna, w 1817 roku, usłyszała wypadek o śmierci swojej przenośnej synodnej syn",,,
+temperature=1.2,1,1,"A, na przykład ""Ktoś pisze"" (Połaczony) pisze o tym, że utwór oznaczony jest za zapytaniem ""Pana Tadeusza"" wydano na 4 lutego 1944 roku. Pozioma, gdzie jest tutaj, był profesorym Wszelne Polskiej Akademii Pucharu Wszelnej Rzeczypospolitej i Muzyc",,,
+temperature=1.2,1,2,"Tak, to jest pytanie na temat miasta, gdzie napisał ""Pana Tadeusza"" i jaką rolną.Year został wydany. Pana Tadeusza to wiele rzeka w zachodniej części Niemczo, znajduje się na okrólach Polski wregiona Międzynarodowego.
+
+Jedyną trwał na to miejsce roku 1551 roku, w tymże ok",,,
+temperature=1.2,2,0,"Na razie, bardzo ważne jest, aby nas dowiedzieć się, o której szukasz opowiadania o smoku, który boi się ogniem. Ale wtedy, mogę zagrać na to opowiadanie na swoim powitajucie: 
+
+Małżona Smoka Boi się ogniamy! 
+
+Przybyła jakaś noc z dajnej nauczonej domowa panie. Zby",,,
+temperature=1.2,2,1,"Oto krótkie opowiadanie o smoku Boi-On, który obejmuje jego przyszłość, jego obojegie na zboże i swoje pogotowie na koniec świata.
+
+Odnawias:
+W cierpliszej atmosferej obciążenia Boi-On był nieznacznie przybranym przez mój dom. Międzi obcymi dniem samowni, zanim mógłbym na",,,
+temperature=1.2,2,2,"Oto opowiadanie na konkretny zmiennopoczynny:
+
+Ogłys zdarzył się, i z przekątnimi punktów światów miasta jest dość nieco ujemnie wychodził, ale na długo czas. Ognia jest przyszłością, narażony nad czymś. Oto na to koncepcję krótkie opowiadanie o smoku,",,,
+temperature=1.2,3,0,"Certainly! I'll elaborate on the key differences between supervised and unsupervised learning:
+
+**Supervised Learning:**
+In supervised learning, the goal is to train a model using labeled data. This means that the model is trained on a dataset that includes input-output pairs (where the output is known, and the input is unknown). The trained model can then be used to make predictions or classifications on new, unseen data. The supervised learning model learns from this data through supervised learning algorithms like linear regression,",,,
+temperature=1.2,3,1,"Certainly! Understanding the difference between supervised and unsupervised learning is crucial in various areas of machine learning and data science, including image processing, speech recognition, and recommendation systems. Let's delve into the key aspects of these two types of learning:
+
+### Supervised Learning
+**Supervised Learning** is a type of machine learning where the goal is to learn a mapping function from input data to a continuous output variable. In supervised learning, the learning algorithm is designed to use labeled examples or a subset of",,,
+temperature=1.2,3,2,"Certainly! To explain the difference between supervised and unsupervised learning, we need to understand the nature of their training methodologies and the types of problems they are typically applied to.
+
+### Supervised Learning
+
+**Definition:**
+Supervised learning involves building models that learn a function to map inputs to outputs, given appropriate training examples. In this context, the training examples contain both inputs and their corresponding outputs. The model is trained to make accurate predictions based on the labeled data.
+
+**Steps:**
+1.",,,
+temperature=1.2,4,0,"the shadows seemed to shrink and the room became dimmer as Mr. Wou is revealed. He approached her with a knowing smile and sat down on the edge of the couch. He patted the side of her head with one hand and began to whisper a few words to her in low tones, as though she were his own child. His eyes were a dark brown, a deep shade of amber that contrasted with her hazel eyes, and a warmth radiated off him as if the world",,,
+temperature=1.2,4,1,"...The door slowly opened, revealing an office room filled with the vibrant hues of spring. The desk was polished silver, its surfaces reflecting sunlight flawlessly. A table next to it held a delicate green tea kettle, its steam rising to the ceiling like a gentle hug. The wall displayed framed paintings of bustling towns, with landscapes bustling in various stages of nature. A stack of books lay scattered on the table, the backsides covered in ink from the ink refill.
+
+A woman in her early twenties st",,,
+temperature=1.2,4,2,"into the dimly lit room where the aroma of freshly brewed coffee enveloped all the corners. The person sitting at the edge of the couch, wearing a business attire, introduced themselves with a warm smile, looking at them with respect. ""Hello, can I help you with something?"" she asked, taking a seat.
+The narrator was impressed by the individual's demeanor and ability to handle an argument with such ease. With a polite greeting, she introduced herself as Miss Alice and explained that they were here",,,
+top_k=10,0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i wykorzystywać wartości wierszowe dla wielu obiektów w obrazie. W tym procesie korzystamy z wielu funkcji, które są wskazane na rysunku, aby pomóc w przetwarzaniu danych.
+
+W pierwszym wersji modelu, który używany w języku Python, jest to",,,
+top_k=10,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na szybkie i efektywne rozwiązywanie problemów na różnych kropek. Zawsze zaczyna się od tego, że w modelach Transformer jest tożsamość, która pozwala na szybkie i efektywne rozwiązywanie problemów. Jednakże, do rozwiązywania problem",,,
+top_k=10,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, tak jak w rozkładach, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu, rozszerzaniu",,,
+top_k=10,1,0,"""Pan Tadeusza"" jest wydany w 1958 roku. W tym wydaniu autora był zatrudniony Tadeusz Pankiewicz, który również był zatrudniony przez autora w 1956 roku.",,,
+top_k=10,1,1,"""Pan Tadeusza"" jest znane jako wydanie filozoficzne z 1899 roku. W tym wydaniu zapisano przez Francisza Tadeusza Kowalskiego (1849-1904). W 1899 roku Kowalski utwor zapisany ""Pan Tadeusza"" został wydany przez Wielkopolskiej Akademii Nauk i Wyz",,,
+top_k=10,1,2,"Oto kilka informacji na temat tego, jak to pytanie jest odpowiednie:
+
+1. ""Pana Tadeusza"" to tytuł autorskiego pisemnika, który utworzył się w 1893 roku.
+
+2. Pana Tadeusz (O. Tadeusz) to nazwisko autorskieho pisemnika, który utworzył się w 1893 roku.
+
+3. W 189",,,
+top_k=10,2,0,"Wszystko okrościumy, nie ma takiego smoku, który boi się ognia. Ognia to prawdopodobnie ognienie w kiepsku, co jest nielegalne i nieprawidłowe. Niektóre smoki mogą być skutecznie wyczerpany przez zewnątrz, ale nie mogą powinieneś się wykorzystać, co może być bardzo sk",,,
+top_k=10,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W dzieci smoku zaczynał bój się ognia. Zawsze chciałby go znieść, aby nie robić cierpliwych ruchów. Wciąż się nie znikniał, bo nie chciał by to zrobić. Wszystkie inne rzeczy, które mogłaby go znieść, nie mogły go sk",,,
+top_k=10,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić się ognią, zaczyna się boić się ognią. Często siębiec z powrotem do smoka, który jest w pełni ogniony, nie jestem w stanie pomóc. Nie mogę ci pomóc, ponieważ nie jestem w stanie odbierać wodnych lub",,,
+top_k=10,3,0,"Supervised and unsupervised learning are two different types of machine learning techniques used for data analysis and pattern recognition. Each has its own unique approach and applications.
+
+### Supervised Learning
+Supervised learning is a type of machine learning where the model is trained on a dataset with labeled examples. In supervised learning, the model learns to predict the output based on the input data. The labeled examples provide the model with the correct output, which is used to adjust the model's parameters to improve its performance.",,,
+top_k=10,3,1,"Sure, I'd be happy to explain the difference between supervised and unsupervised learning.
+
+Supervised Learning:
+Supervised learning is a type of machine learning where we have a labeled dataset. In this type of learning, the model is trained to learn a mapping from input data to output data. The model learns to make predictions based on the labeled data, and it uses the output data to adjust the model's parameters to improve its accuracy.
+
+Unsupervised Learning:
+Unsupervised learning is a type",,,
+top_k=10,3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Supervised learning is a type of machine learning where the model is trained on a labeled dataset, which contains both input and output data. The input data consists of features that the model can use to make predictions or classifications, while the output data contains the correct",,,
+top_k=10,4,0,"the light of dawn began to filter through the curtains, casting a soft, golden glow across the room. The air was crisp and fresh, carrying the scent of blooming flowers and the warm breath of the sun. The sound of birds chirping and the distant hum of a nearby street filled the air, creating a soothing melody that seemed to comfort the soul. The room was a sanctuary, a place where the world seemed to slow down, and the peace and tranquility were truly palpable. The",,,
+top_k=10,4,1,"...and the room was dimly lit, the only light coming from the flickering candle in the corner. As the door closed behind him, a sense of unease crept into the air. It was the scent of old books, the soft hum of a bookshelf, and the faint sound of the wind through the leaves in the garden. He had been in this room before, but he had never felt this familiar.
+
+He stepped inside, the room feeling strangely familiar. The old-fashioned furniture",,,
+top_k=10,4,2,"The door slowly opened and a warm, familiar light filtered through the cracks. The air was heavy with the scent of freshly brewed coffee and the aroma of the freshly baked bread. The room was dimly lit, but it was enough to make one feel at home. The woman, her face illuminated by the light, greeted the visitor with a smile. ""Hello, welcome to our home. How may I assist you?"" she asked, her voice warm and inviting.
+As the woman introduced herself, she",,,
+top_k=30,0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i wykorzystywać przekształcone (transformed) danych. To proces jest zastosowany w wielu klasach machine learning i sztuczne inteligencji, szczególnie w teoria rozwiązywania i wykorzystywaniu algorytmów rozwiązywania modeli.
+
+W kontekście modelu Transformer, mechaniz",,,
+top_k=30,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na przestrzeni odcinków, które są wskazane na kierunki, które są używane przez model. Ten proces uwagi w modelach to proces, który pozwala na przestrzeni odcinków, które są wskazane na kierunki, które są używane przez model. Ten proces uwagi",,,
+top_k=30,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, szczególnie w innych aplikacjach, takich jak naturalne inteligencje, machine learning, i nauki sztucznego. Jednakże, jedna z kluczowych zastosowań to tworzenie inteligentnych witrybników, które mogliby sprawdzić czy są poprawne, aby dodać do swojego",,,
+top_k=30,1,0,"""Pan Tadeusza"" jest odkrytym pisemem, który utworzono przez polskiego pisarza i dramatycznego aktorów, które w latach 1850-1860. Jest to pisarz Franciszek Stendhal (1787-1871), który utworzył również ""Rzeczpospolita"" (1856) i ""Pana",,,
+top_k=30,1,1,"""Pan Tadeusza"" jest znane jako wydanie filozoficzne z 1899 roku. W tym wydaniu zapisano przez Francisza Tadeusza Kowalskiego (1849-1904). W 1899 roku Kowalski utwor zapisany ""Pan Tadeusza"" został wydany przez Wielkopolskiej Akademii Powszechnych N",,,
+top_k=30,1,2,"Oto kilka informacji na temat tego, jak to pytanie polega:
+
+1. ""Pana Tadeusza"" to nie tylko unikalny tytuł, ale także tytuł autora i czasu wydania.
+
+2. Autorem tych wydaniech jest Pana Tadeusz Kosiński, który był profesorem angielskiego języka.
+
+3. Wydano to na początku 1904 roku.
+
+4. Wydanie zostało",,,
+top_k=30,2,0,"Wszystko mi się nie wpadzie, ale powinieneś pomyśleć o smoku, który boi się ogniam. Może to być coś, co nie jestem w stanie rozwijać. Dlaczego to powinieneś pomyśleć?",,,
+top_k=30,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W dzieci, zaczynając od początku świata, zaczęła smoka. Była to niejednolinie, niejednolinie w ciepłym, niepokojącego świata. Wszystko, co jej widziła, byłoby niesamowitym. Smoka zauważyła na",,,
+top_k=30,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić przed ogniem, może być niewielkie i czyste, ale do niego nie wchodzi. Jego oczekiwanie na odgrywającego się ogniem światło nie jest trudne, ale nie ma jednoznacznej reakcji. Smok, który zacz",,,
+top_k=30,3,0,"Supervised and unsupervised learning are two different types of machine learning techniques used for data analysis and pattern recognition. Each has its own unique approach and applications.
+
+### Supervised Learning
+Supervised learning is a type of machine learning where the model is trained on a dataset with labeled examples. In supervised learning, the model learns to predict the output based on the input data. The labeled examples provide the model with the correct output, which is used to adjust the model's parameters to improve its performance.",,,
+top_k=30,3,1,"Sure, I'd be happy to explain the difference between supervised and unsupervised learning.
+
+Supervised Learning:
+Supervised learning is a type of machine learning where we have a labeled dataset. In this type of learning, the model is trained to learn a mapping from input data to output data. The model learns to make predictions based on the labeled data, and it uses the output data to adjust the model's parameters to improve its accuracy.
+
+Unsupervised Learning:
+Unsupervised learning is a type",,,
+top_k=30,3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Supervised learning is a type of machine learning where the model is trained on a labeled dataset, which contains both input and output data. The input data consists of features that the model can use to make predictions or classifications, while the output data contains the correct",,,
+top_k=30,4,0,"the light of dawn began to filter through the curtains, casting a soft, golden glow across the room. The air was crisp and fresh, carrying the scent of blooming flowers and the warm breath of the sun. The sound of birds chirping and the distant hum of a nearby street filled the air, creating a soothing melody that seemed to comfort the soul. The room was a sanctuary, a place where the world seemed to slow down, and the peace and tranquility were truly palpable. The",,,
+top_k=30,4,1,"...The door slowly opened, revealing a room filled with the soft glow of moonlight filtering through the windows. The room was cozy, with soft cushions and a fireplace that radiated warmth. A warm fire crackled beneath the old wooden table, and a small table set with some tea and some snacks was placed nearby. The aroma of tea and snacks filled the air, and the aroma of a familiar aroma wafted through the room, making the person inside feel comfortable and at home.
+
+The person",,,
+top_k=30,4,2,"The door slowly opened and a warm, familiar light filtered through the cracks. A soft, comforting sound echoed through the hallway, drawing the attention of the two travelers. They stepped forward cautiously, their eyes scanning the room for any sign of danger or intrusion. The room was dimly lit, with a small, comfortable sofa and a small desk by the window. The furniture was arranged in a simple, yet inviting manner, with a few comfortable armchairs and a comfortable chair placed against the window.",,,
+top_p=0.5,0,0,"Mechanizm uwagi w modelach Transformer jest bardzo kluczowym elementem, który umożliwia wykorzystanie wielu różnych struktur danych w modelach, aby pomagać w procesie naturalnym. W tym celu modeli Transformer są zastosowane w wielu kierunkach, takich jak naturalistyczne inteligencje, inteligencje w rozwoju, inteligencja w przemyśleniu i inteligencja w programowaniu",,,
+top_p=0.5,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który umożliwia kompresję danych, które są często używane w modelach, aby stworzyć nowe modely, które są bardziej efektywnie odpowiedzialne dla danych. W tym celu model jest tworzony z kilku kroków:
+
+1. **Plik wagi**: W tym kroku tworzy się kolumna wagi, która",,,
+top_p=0.5,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany do procesu interpretacji naturalnych, czyli rozwoju inteligencji w języku naturalnym. W tym celu modeli Transformer mogą być używane do rozwoju inteligencji w języku naturalnym, aby pomagać w rozwoju inteligencji w języku naturalnym.
+
+W modelach Transformer są używane dwie klasy: Transformer (transformer) i Encoder-",,,
+top_p=0.5,1,0,"""Pan Tadeusza"" jest wydano przez Polskiego Towarzystwa Zdobywania i Zrozumienia (PZSZ). Jest to pierwszy z trzech utworów z powodu Polski Towarzystwa Zdobywania i Zrozumienia, który utworzył ""Pan Tadeusza"". 
+
+Zdobywania i Zrozumienia to organizacja, która po raz pierwszy zdecydowana",,,
+top_p=0.5,1,1,"""Pan Tadeusza"" jest znany jako wydanie literatury Polskiej w 1920 roku. W tym roku utwor został wydany przez Polskie Wydawnictwo Polskie (PZW).",,,
+top_p=0.5,1,2,"Oto kilka informacji o tym, jak to pytanie jest prawidłowo rozwiązać:
+
+1. ""Pana Tadeusza"" to tytuł autora, który nie byłby w stanie zasugerować, że to tytuł jego pierwszego utworu. Warto pamiętać, że autori mogą utworzyć wiele tytułów, ale nie mogą zasugerować, że to jest tytuł swojego pierwszego utworu.
+
+2.",,,
+top_p=0.5,2,0,"Wszystko okazuje się bardzo trudne, ale nie mam wiedzy, jak to możliwe. Nie mogę to zrobić ani w tym, ani w innym sposób.",,,
+top_p=0.5,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W dziedzinie smoków, gdzie ognia jest jednym z najbardziej znanych i niezwykłych wydarzeń, niezwykłego i nieznanego, jest zazwyczaj smok, który boi się ognia. 
+
+Smok, który nie tylko boi się ognia, ale i o tym",,,
+top_p=0.5,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić ognia, nie ma zbyt wiele czasu, aby zrozumieć, w jakim sposób się to robi. Wszystko, co go robi, jest zrozumiałe i niezwykłe. Smok nie ma wątpliwości, że jest w stanie z",,,
+top_p=0.5,3,0,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they work with and the nature of the relationship between the data and the target variable.
+
+Supervised Learning:
+In supervised learning, the algorithm is trained on a labeled dataset, which means that the input data and the corresponding target variable (the desired output) are provided. The algorithm learns a mapping between the input data and the target",,,
+top_p=0.5,3,1,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they work with and the type of problem they are designed to solve.
+
+Supervised learning involves training a model on a labeled dataset, where the input data (features) and the corresponding output data (labels) are provided. The model learns to map the input data to the output data based on the labeled data. The goal of",,,
+top_p=0.5,3,2,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they are trained on and the nature of the relationship between the data and the target variable.
+
+### Supervised Learning
+In supervised learning, the algorithm is trained on a labeled dataset. This means that the data points are labeled with a target variable, and the algorithm learns to predict the target variable based on the input features. The",,,
+top_p=0.5,4,0,"The door slowly opened and a warm, welcoming light filtered through the cracks, casting a soft glow over the room. The air was filled with the scent of freshly baked bread and the aroma of freshly brewed coffee, mingling with the familiar sound of the door closing behind them. They stepped inside, their footsteps echoing off the polished wood floor. The room was cozy, with a comfortable sofa and a comfortable armchair at one end, and a small table with a few books and a few cups of tea",,,
+top_p=0.5,4,1,"The door slowly opened and a warm, welcoming light filtered through the cracks, casting a soft glow over the room. The air was filled with the scent of freshly baked bread and the faint aroma of freshly brewed coffee. The woman, who had been waiting for the door to open, was standing at the entrance, her eyes wide with surprise and excitement. She had been looking forward to this moment for weeks, and now it was finally here. She took a deep breath and stepped forward, her heart pounding",,,
+top_p=0.5,4,2,"The door slowly opened and a warm, familiar light filtered through the cracks, casting a soft glow on the room. The door was old and worn, but it was still the same door that had led her to this place. She stepped inside, her heart racing with excitement and a sense of anticipation. The room was cozy and welcoming, with soft, plush cushions and a fireplace that added warmth to the space. She sat down on a comfortable chair and took a deep breath, feeling the familiar warmth of",,,
+top_p=1.0,0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i poprawić zbiór danych. Oto kilka zamijących przykładów, które znamy z mojego modelu transformers:
+
+1. Uwagi na danych:
+   - Zapisywane w formie danych, które można poprawić (np. dodawanie ścieżek lub dodawanie pojedynczego elementu)",,,
+top_p=1.0,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na utwierdzenie procesu autorskimi w przewidywaniu i interpretacji danych, takim jak naturalne komunikacje. Wyjaśnienie to jest bardzo kluczowe dla wielu technologii, takich jak AI, zamiast informacji o klasycznym procesie autorskim.
+
+W modelach Transformer (np.",,,
+top_p=1.0,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, jak również w rozkładach danych, które są przekształcone przez model. Dzień dobry! Czy mogę Ci pomóc z tematyką mechanizmu uwagi w modelach Transformer?",,,
+top_p=1.0,1,0,"""Pan Tadeusza"" jest odkrytym pisemem filozofa i filozofycznego ziemskiego filozofa i filozofycznego Polskiego Towarzystwa Filozofycznego (PTF) Stanisława Tadeusza. Pierwszy wersji utworu publicznie skonferował w 1892 roku.
+
+W 1901 roku w st",,,
+top_p=1.0,1,1,"""Pan Tadeusza"" jest jednym z najpopularniejszych treści biura Pana Tadeusza, który jest wzięty z Polski w 1972 roku. Zawar biur na powołki Pana Tadeusza został wydany w 1971 roku. Warto pamiętać, że ""Pana Tadeusza"" może być również używany za ""Pana Tadeusz Mikoł",,,
+top_p=1.0,1,2,"Oto kilka informacji na temat tego, jak to pytanie polega:
+
+1. ""Pana Tadeusza"" to nie tylko unikat, ale również literatura z różnych literaturystycznych wydawców.
+
+2. W tym temacie często znajduje się kilka różnych versionów, z których najbardziej znane są:
+
+   a) ""Pana Tadeusza"", po raz pierwszy wybrane przez Kolumbiano Tade",,,
+top_p=1.0,2,0,"Wszystko mi się nie wpadzie, ale powinieneś pisz ten opowiadanie, ponieważ ognia to nie jest tylko ogniem, ale również trudna, pustka i emocjonalna. Przepraszam, ale nie mam takiego w tym typu zdobycia.",,,
+top_p=1.0,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W przyszłości zaczynam, gdy na zewnątrz pozwoli się ognia,  
+Ognia, której smok nie mógłby wspanie spokojnie podzielić.  
+Mam nadzieję, że ognia zamiast tego oznacza ciężar,  
+Wystarczy tylko przygotować nas na",,,
+top_p=1.0,2,2,"Oto opowiadanie o smoku, który boi się ognia:
+
+Smok był odmawiałym człowiekiem, który nie mógł przekonować się, że świat na jego śniegu jest bezpieczny. Zawsze kuchniał długie czasy, aby odkryć znane zamiary i ryzyki, które mogły wydarzyć się na jego śniegu. Zamiast ujścia się",,,
+top_p=1.0,3,0,"Supervised and unsupervised learning are two widely used machine learning techniques, each with its own strengths and application in different situations. Let's examine these two concepts in detail.
+
+Supervised Learning:
+In supervised learning, the model is trained using labeled data. This means that the model is given a set of inputs (features) and their corresponding outputs (labels). The goal of supervised learning is to learn a mapping from inputs to outputs such that the model can make accurate predictions on new, unseen data.",,,
+top_p=1.0,3,1,"Certainly, I'd be happy to explain the difference between supervised and unsupervised learning. 
+
+Supervised Learning:
+In supervised learning, the model is trained on a labeled dataset, which means the data has been divided into training and testing sets. The model is trained to learn the relationship between the input features and the desired output labels. When the model is tested on an unseen dataset, it makes predictions on the testing data and evaluates its performance. This process is repeated multiple times, and the model is",,,
+top_p=1.0,3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Supervised learning is used when the data being used for analysis is labeled or has a predefined structure. In supervised learning, the model is trained on a dataset that has known examples of correct and incorrect labels. The goal of supervised learning is to learn the relationship",,,
+top_p=1.0,4,0,"the rustle of the curtains suggested a visitor, and the door slowly opened, revealing a pair of eyes that had been lost in the shadows of time. The man in the dim light, dressed in a crisp white suit with a stylish bow tie, emerged from the shadows. His presence made the room suddenly seem larger, his presence like a beacon of hope in a world of darkness. The man extended his hand, a gentle touch that felt warm and familiar. ""Welcome, Mr. Carter,"" he",,,
+top_p=1.0,4,1,"...The door slowly opened, revealing an old, weathered entrance. The old door was adorned with the occasional piece of old wood, which added a touch of history to the room. As the door swung open, the air was filled with the scent of aged paper and leather, which gave off a sense of old-world charm. The sound of a heavy wooden door locking behind it was the first sound to pierce the silence.
+
+Inside, the room seemed to be a forgotten attic, a place that",,,
+top_p=1.0,4,2,"The door slowly opened and a warm, gentle light filtered through the cracks, casting a soft glow on the room. The woman who had entered the room was a woman with long, dark hair, eyes that seemed to take in every detail with a keen observation, and a smile that was infectious and almost inviting. Her name was Lily, and she was a doctor, with a gentle, caring demeanor that many found comforting in her presence.",,,
+max_new_tokens=50,0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i poprawić zmiennoprzecinkowe w modelach, które są wykorzystywane do rozpozn",,,
+max_new_tokens=50,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na utratę czasu i efektywność w przewidywaniu i interpretacji danych. Zawsze powin",,,
+max_new_tokens=50,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, szczególnie w innych ekspertach języków naturalnych, ale także w innych spektrach. W ramach mechan",,,
+max_new_tokens=50,1,0,"""Pan Tadeusza"" jest odkrytym pisemem, który utworzono przez Hiszpanskiej akademii nauk i poświęcił się wiedzy ziemskiej. Niekt",,,
+max_new_tokens=50,1,1,"""Pan Tadeusza"" jest znane jako wydanie filozoficzne z 1899 roku. W tym wydaniu zapisano przez Francisza Tadeusza Kowalskiego (184",,,
+max_new_tokens=50,1,2,"Oto kilka informacji na temat tego, jak to pytanie polega:
+
+1. ""Pana Tadeusza"" to nie tylko unikalny tytuł, ale także tytuł autora i czasu wydania.
+
+2.",,,
+max_new_tokens=50,2,0,"Wszystko mi się nie wpadzie, ale powinieneś pomyśleć o smoku, który boi się ogniam. Może to być coś, co po prostu nie zawsze zachowuje się",,,
+max_new_tokens=50,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W powietrzu śmiertelnego, na zewnątrz, smok zaczął boić się ogniem",,,
+max_new_tokens=50,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić przed ogniem, może być niewielkie i czyste, ale do niego",,,
+max_new_tokens=50,3,0,"Supervised and unsupervised learning are two different types of machine learning techniques used for data analysis and pattern recognition. Each has its own unique approach and applications.
+
+### Supervised Learning
+Supervised learning is a type of machine learning where the model is",,,
+max_new_tokens=50,3,1,"Sure, I'd be happy to explain the difference between supervised and unsupervised learning.
+
+Supervised Learning:
+Supervised learning is a type of machine learning where we have a labeled dataset. In this type of learning, the model is trained to learn",,,
+max_new_tokens=50,3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Sup",,,
+max_new_tokens=50,4,0,"the light of dawn began to filter through the curtains, casting a soft, golden glow across the room. The air was crisp and fresh, carrying the scent of blooming flowers and the warm breath of the sun. The sound of birds chirping and",,,
+max_new_tokens=50,4,1,"...The door slowly opened, revealing a room filled with the soft glow of moonlight filtering through the windows. The room was cozy, with soft cushions and a fireplace that radiated warmth. A warm fire crackled beneath the old wooden table, and",,,
+max_new_tokens=50,4,2,"The door slowly opened and a warm, familiar light filtered through the cracks. A soft, comforting sound echoed through the hallway, drawing the attention of the two travelers. They stepped forward cautiously, their eyes scanning the room for any sign of danger or intrusion",,,
+max_new_tokens=200,0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i poprawić zmiennoprzecinkowe w modelach, które są wykorzystywane do rozpoznawania i analizowania danych. Warto zapisać, że tego mechanizmu nie jest w pełni zrozumieni, ale jest to prawdziwa kwestia, której wymaga się zrozumienia i rozważenia.
+
+W modelach Transformer, mechanizm uwagi jest bardzo efektywny, ponieważ przechowywa się w modelu wszystkie użycie wątki, które są potrzebne do rozpoznawania i analizowania danych. Wszystko to jest proces, który jest wykorzystywany do obliczenia i poprawienia zmiennoprzecinkowych, aby ensure, że model jest w porządk",,,
+max_new_tokens=200,0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na utratę czasu i efektywność w przewidywaniu i interpretacji danych. Zawsze powinien być uwzględniony, ale może być również włączone w certainie przypadkach. Zamiast tego, aby opowiedzieć kilka zdaniach o tym, jak to działa, mogę wymienić kilka zasad, które pozwoliły na zwiększenie efektywności modelu Transformer:
+
+1. Uwagi w modelu:
+   - Model Transformer może wykorzystać użycie ustawionych wstępnych danych, aby wyprowadzić jednoznaczne uwagi na wskazówki dla danych, które są nieodpowiednikiowe.
+
+2. Współczesne użycie:
+   -",,,
+max_new_tokens=200,0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, szczególnie w innych ekspertach języków naturalnych, ale także w innych spektrach. W ramach mechanizmu uwagi w modelach Transformer wykorzystuje się komputerowy proces przestrzenowy, który pomaga w rozpoznawaniu i wykorzystaniu krytyki (w tym kryterium optymalnym) w procesie rozpoznawania tekstu.
+
+W celu przetwarzania tekstu w modelach Transformer, model jest przestrzenny na wielu kryteriach, zanim odpowiada za najważniejsze kryteria. Kryteria, które przestrzegają się przez model, to są kryteria optymalne, które są to, co jest najważniejsze do wykorzystania w",,,
+max_new_tokens=200,1,0,"""Pan Tadeusza"" jest odkrytym pisemem, który utworzono przez Hiszpanskiej akademii nauk i poświęcił się wiedzy ziemskiej. Niektóre osoby, które mogłyby być znane odpowiednio za to, które utworzył, to:
+
+1. Włoski: Oto kilka znanych narodów, które mogłyby być odpowiednio za to, które utworzył:
+
+   - Ośrodkowie: Józef Piłsudski, Józef Wielkopolski
+   - Pucharowie: Józef Kwasniowski, Józef Sochał
+   - Sztuki: Józef Wielkopolski, Józef Piłsudski
+   - Wielkopolskie: Józef Wielkop",,,
+max_new_tokens=200,1,1,"""Pan Tadeusza"" jest znane jako wydanie filozoficzne z 1899 roku. W tym wydaniu zapisano przez Francisza Tadeusza Kowalskiego (1849-1904). W 1899 roku Kowalski utwor zapisany ""Pan Tadeusza"" został wydany przez Wielkopolskiej Akademii Powszechnych Nauk w Wielkopolskim.",,,
+max_new_tokens=200,1,2,"Oto kilka informacji na temat tego, jak to pytanie polega:
+
+1. ""Pana Tadeusza"" to nie tylko unikalny tytuł, ale także tytuł autora i czasu wydania.
+
+2. Twój pytanie polega na tym, że ""Pana Tadeusza"" jest unikalnym tytułem, który został utworzony przez Francisza Tadeusza, który był autorem tego pisownika.
+
+3. Francisza Tadeusza był autorem tego pisownika, który miał swoją wersję wydanej w 1980 roku.
+
+4. ""Pana Tadeusza"" to unikalny tytuł, który został utworzony przez Francisza Tadeusza, który był autorem tego pisownika.
+
+5. W roku 1980 (np. 1980-2020), był to pierwszy czasowy",,,
+max_new_tokens=200,2,0,"Wszystko mi się nie wpadzie, ale powinieneś pomyśleć o smoku, który boi się ogniam. Może to być coś, co po prostu nie zawsze zachowuje się zgodnie z normami i prawem, może to być ochrona, rezerwacja, zbyt duża ilość kosztów, a może to coś innego. Nie mogę przynieść niestosowej opowiedzi lub informacji o tym, co to znam. Jeśli masz jakieś poprawki lub więcej szczegółów, mogę pomóc.",,,
+max_new_tokens=200,2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W powietrzu śmiertelnego, na zewnątrz, smok zaczął boić się ogniem. Zawsze zaczynając od najgorszego, w pełni zanim zrozumiał, że to ognia, bo w końcu był tak zły, że nie mógł przestać się czuć, że to nie jest tylko ognia, ale też ognia, która może przynosić mu się śmiertelne zbrodni.
+
+Przepraszam sobie, że nie wiedziałem, że to ognia, ale przeważaliśmy na niej. Smok był na to zawsze zaczynając od najgorszego, a zrozumiał, że to ognia, bo zawsze był tak zły,",,,
+max_new_tokens=200,2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić przed ogniem, może być niewielkie i czyste, ale do niego nie wychodzi to samo. Wszystko, co odwołuje się do smoku, zaczyna się boić, ale nie wspaniło się z ogniem. Wszystko, co odwołuje się do smoku, zaczyna się boić, ale nie wspaniło się z ogniem. Smok, który zaczyna się boić przed ogniem, może być niewielkie i czyste, ale do niego nie wychodzi to samo. Wszystko, co odwołuje się do smoku, zaczyna się boić, ale nie wspaniło się z ogniem. Wszystko",,,
+max_new_tokens=200,3,0,"Supervised and unsupervised learning are two different types of machine learning techniques used for data analysis and pattern recognition. Each has its own unique approach and applications.
+
+### Supervised Learning
+Supervised learning is a type of machine learning where the model is trained on a dataset with labeled examples. In supervised learning, the model learns to predict the output based on the input data. The labeled examples provide the model with the correct output, which is used to adjust the model's parameters to improve its performance. The goal is to learn a mapping between the input features and the output labels.
+
+**Key Characteristics:**
+- **Training Data:** The data used to train the model.
+- **Output:** The predicted output for each input.
+- **Label:** The correct output for each input.
+- **Learning Algorithm:** Typically involves a supervised learning algorithm such as linear regression, logistic regression, decision trees, or neural networks.
+
+### Unsupervised Learning
+Unsupervised learning, on the other hand, is a",,,
+max_new_tokens=200,3,1,"Sure, I'd be happy to explain the difference between supervised and unsupervised learning.
+
+Supervised Learning:
+Supervised learning is a type of machine learning where we have a labeled dataset. In this type of learning, the model is trained to learn a mapping from input data to output data. The model learns to make predictions based on the labeled data, and it uses the output data to adjust the model's parameters to improve its accuracy.
+
+Unsupervised Learning:
+Unsupervised learning is a type of machine learning where there is no labeled dataset. In this type of learning, the model is trained to identify patterns or structures in the data without any explicit labels. The model learns to group similar data points together and can then use these patterns to make predictions or insights.
+
+In summary, supervised learning is when the model is trained on labeled data, while unsupervised learning is when the model is trained on unlabeled data.",,,
+max_new_tokens=200,3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Supervised learning is a type of machine learning where the model is trained on a labeled dataset, which contains both input and output data. The input data consists of features that the model can use to make predictions or classifications, while the output data contains the correct labels or outcomes. The goal of supervised learning is to learn a mapping between the input data and the output data, such that the model can accurately predict the correct labels for new, unseen data.
+
+On the other hand, unsupervised learning is a type of machine learning where the model is trained on unlabeled data, which contains no input or output data. The goal of unsupervised learning is to discover patterns or structures in the data that the model can then use to make predictions or classifications.",,,
+max_new_tokens=200,4,0,"the light of dawn began to filter through the curtains, casting a soft, golden glow across the room. The air was crisp and fresh, carrying the scent of blooming flowers and the warm breath of the sun. The sound of birds chirping and the distant hum of a nearby street filled the air, creating a soothing melody that seemed to comfort the soul. The room was a sanctuary, a place where the world seemed to slow down, and the peace and tranquility were truly palpable. The person behind the door was a kind and gentle woman, her eyes shining with a warm, loving glow as she looked into the room with a gentle smile. She knew that this was the first time she had ever seen a human being, and she was thrilled to finally be in the presence of someone who truly cared for her. They began a conversation, a shared experience that would last for hours.",,,
+max_new_tokens=200,4,1,"...The door slowly opened, revealing a room filled with the soft glow of moonlight filtering through the windows. The room was cozy, with soft cushions and a fireplace that radiated warmth. A warm fire crackled beneath the old wooden table, and a small table set with some tea and some snacks was placed nearby. The aroma of tea and snacks filled the air, and the aroma of a familiar aroma wafted through the room, making the person inside feel comfortable and at home.
+
+The person in the room sat at the table, sipping on a cup of tea and savoring the flavors. The tea was a dark tea with a hint of cinnamon and a slight bitterness, and the person found it comforting to taste it with the warm fire and the cozy atmosphere. They enjoyed the tea and the fire, feeling grateful for the warmth and comfort that the fire provided.
+
+The person decided to sit up, stretching and stretching, feeling the warmth of the fire on their skin. They took a",,,
+max_new_tokens=200,4,2,"The door slowly opened and a warm, familiar light filtered through the cracks. A soft, comforting sound echoed through the hallway, drawing the attention of the two travelers. They stepped forward cautiously, their eyes scanning the room for any sign of danger or intrusion. The room was dimly lit, with a small, comfortable sofa and a small desk by the window. The furniture was arranged in a simple, yet inviting manner, with a few comfortable armchairs and a comfortable chair placed against the window. The room was quiet, save for the soft murmur of the wind through the window.
+
+The woman approached the desk, her eyes meeting the man's. She smiled warmly, ""Good morning, my dear. I hope you're doing well."" The man, who had been dressed in a casual shirt and jeans, nodded in response. ""I am, thank you."" He gestured to the sofa, which was now occupied by his wife and daughter. ""It's been a long day, hasn",,,
+repetition_penalty=1.2,0,0,"Mechanizm uwagi (attention) w modelach genericznych, które takimi aspekty zaimplementowaliśmy w nowoczesnym serwisie, to ważny element, który pomaga utrzymywaniu konkretnej struktur i procesu informacji.
+
+W kontekście generoczne modeli generacyjnego, ustawienie uwagi skutecznie sprawia:
+
+1. Zazwyczaj tworzy jednostkę """,,,
+repetition_penalty=1.2,0,1,"Mechanizm ustawienia (Attention Mechanism) w Modelach Transformers obejmuje przestrzeganie zmiennych obiektów przez funkcję attention oraz ich usunięcie. To celem jest pomagać na podobnym co niech obiekty są jedynymi elementami tego samego wykonywania i że to mało potencjalne.
+
+Przykładem może być to użycie tego technika w",,,
+repetition_penalty=1.2,0,2,"Mechanizm uważy na koncie ""użycie"" tekstu lub słów jako elementy zmiennoprzecinkowe i klasycznych warunki wektora punktu (KVP) zgodnie z tematem Modeli Transformers.
+
+1. KVP - Kvp to przestrzeń dobywania obrazów, której każdy element zawiera informacje o kierowaniu oraz współrzędnej elementu. Przy",,,
+repetition_penalty=1.2,1,0,"""Panat Podzio"" jest trzym literem zapisywany przez polskiego pisarza Henryka Panościa (1760-1824). Oto kilka informacji o tym:
+
+1. Wyraźność: W tekście ""pano podzie"" używane są słowa zbyt wielokrotnie do niegoznawcze.
+
+2. Kierunki:
+   - Przedmi",,,
+repetition_penalty=1.2,1,1,"""Panie Tadeusz"" jest znane jako opis z miedzi pięknej przez Polskę przed jej rozegraniem (1795). Opis to pochodzi od Jerzego Baczewskiego.
+
+W 1804 roku opisał się ""Panie Tadeusz"" biskupa Wielkopolskim Franciszek Stary, który prowadził gościanę dla króla Ludowiła i jego żony K",,,
+repetition_penalty=1.2,1,2,"Oczywiście! ""Pan Tadeusz"" to zaszyfrowane tytuł tekstu, który nie posiada znaczenia dla pierwszej autorskiej strony, która napisała go. W rzeczywistości przynosiłoby się, że pisarz tańca był przez wiele lat, ale jego identyfikacja jest uderzone.
+
+W przypadku tego typu titulów (pamiętajcie o wszystkich",,,
+repetition_penalty=1.2,2,0,"Wszystko mi się nie wpadzie w oczy, ale jeśli chcesz, możesz napisać to, co chciałbyś zamiast ""smoka"". Zawsze będę wdzięczny za każdą propozycję do mnie!",,,
+repetition_penalty=1.2,2,1,"Oto krótkie opowieść o smuce Boji:
+
+Zabawny wieczór w dzisiejszym roku skończył się na czterech miejscach - na paskiem i samorządzie. Zamiast tego, w dalszej części świata, gdzie jestem zazwyczaj rozmówiony, zaszyła w miarę oskarżenie.
+
+Wszystkie sąlewości są st",,,
+repetition_penalty=1.2,2,2,"Oto opowiedzenie o smokach z niewłaściwym tematem:
+
+W czasach rozmowy między pięknymi ludźmi w obecnej Meksykii spotkał się z drugim imieniem, tajemnicą i wybranonymi odrodzeniami. Smoki, którzy nie dotudziły nadami swoich trzech kluczowych krytyków (konkretnego muzycznego",,,
+repetition_penalty=1.2,3,0,"Supervised Learning: Supervised learning is an approach in machine learning where we have labeled data that includes both inputs (features) and outputs (labels). The goal of this type of model is to learn a mapping function from input features to output labels such that it can make accurate predictions or classifications on new unseen instances.
+
+Unsupervised Learning: Unsupervised learning refers to models which don't rely on any training examples for their operation. Instead, they analyze patterns within unlabelled data through techniques like",,,
+repetition_penalty=1.2,3,1,"Sure! Let's delve into the differences between Supervised Learning (also known as Classification) and Unsupervised Learning.
+
+### Supervised Learning
+
+**Definition:** 
+Supervised learning is a type of machine learning where we have both labeled training data points along with corresponding labels or outputs for those instances. The goal in this model is to learn an underlying function that can predict one output from another based on given input-output pairs.
+
+**Key Characteristics:**
+1. **Labelled Data**: We provide examples",,,
+repetition_penalty=1.2,3,2,"Supervised Learning vs Unsupervised Learning: These two types of machine learning algorithms differ in their approach to analyzing data for prediction or inference.
+
+### Supervised Learning:
+**Definition:** 
+In supervised learning, we have labeled training examples that provide us with both input features (X) and corresponding output labels (Y). The goal is to learn a mapping from inputs to outputs such that it can predict future outcomes based on past experiences.
+- **Pros:**
+  - It allows you to train your model",,,
+repetition_penalty=1.2,4,0,"the light of dawn began to filter through the curtains as I stepped into the room. It was not just any ordinary house; it had been meticulously decorated for my arrival in this new life. A large fireplace stood at the center of the living space, its flames casting an eerie glow that seemed to taunt me with every flicker.
+
+The walls were adorned with intricate murals depicting scenes from my childhood memories – portraits of my parents, historical photographs of my grandparents, and illustrations of ancient civilizations long ago",,,
+repetition_penalty=1.2,4,1,"...The room was quiet save for the faint hum of electricity that seemed to pulse through every inch of the space. It felt like there were people in this place but no one could be found or heard. As the shadowy figure approached cautiously, curiosity gnawed at the corners of my mouth.
+
+I closed my eyes and took deep breaths, trying to calm myself down before I faced what lay ahead. But as soon as I did so, something strange happened – everything around me began to shift",,,
+repetition_penalty=1.2,4,2,"The door slowly opened and revealed a room filled with chaos - broken furniture, shattered glass, and scalding water from the fire that had just been extinguished.
+
+As he entered the room, Wu Zhenyuan felt his heart racing with fear and panic as he realized what was happening around him. The fire had started in the kitchen, spreading quickly through the house without any warning.
+
+He knew it wouldn't be long before everything went down if they didn't get out of this place fast enough",,,
+repetition_penalty=1.5,0,0,"Mechanizmy użycieużywanego do przydatnej pracy - utworzenia kluczowych elementów i zastosowania metod wykorzystywanych przez nasze modele naturalnych (modely generacyjne) są bardzo skutecznymi dla wieloboryków danych.
+
+1. Utwórz kierownicy: W temacie ""Nauka"" jako pierwszy będzie tworzyć swoje sieć interakcji bez konkre",,,
+repetition_penalty=1.5,0,1,"Mechaniza umowy (Attention Mechanism) – to elementy poziome do obliczeń dla wielowidocznych teorii i metody klasyfikacji na bazie danych wymagających procesu naturalnego interpretowania języka zmiennego.
+
+Uwaga ma być zapewniona przez odpowiednik powodzenia przed użyciem tego mechanismi:
+
+1. Zabezpieczenie sensibilności: Użytkownicy mogą mieć",,,
+repetition_penalty=1.5,0,2,"Mechanika użycia nauczanej i testowальной informacji (UAI) oraz Mechaniku ewakuowania nieuwagów przepisanych przez модель do stanowego uczenia się.
+
+1. UAMI: W systemie Machine Learning Modeli generuje nowe teoretyczne obrazowanie poprzez proces umowy danych z danymi uczątego lub trainonegos.
+2. EAVI - Obiektna ewalu",,,
+repetition_penalty=1.5,1,0,"""Panat Podzio Sztuki Polski"", czyli ""Proces Pani Aleksandra Wielkowska Góra,"" jest one z czterech innych traktatań piosenek urodowanych przez Jacewa Stasiu.
+
+W 1985 r., po raz pierwszy przygotowywanego za pomoca stacji elektroniczną STS (Stacje and Stations of the Polish People's Republic), pod",,,
+repetition_penalty=1.5,1,1,"""Panie Pannosze"", czyli ""The Panettone,"" to pisownia serialu filmowego z dnia 18 czerwonego (30 marca) do nocy czarnych (5 lipca). Pisowano przez Krzyształa Kajkiewicz.
+
+W tym czasopiśmie są udane przygody dla wieloletnich dzieci na podstawiu masywny panek oczekiwanym po st",,,
+repetition_penalty=1.5,1,2,"Oczywiście! ""Pan Tadessa"" to zaszyfrowane tytuł treści słowa od angielskiego języka (Anglo-Saxon), który był przez pięć-literny czasu użyty jako nazwa dokumentów historii. Tytuł powinien być otworzony na pionowej pozycji 2348.
+
+Zapis ten zawiera kilku typowych znaczenia:
+
+1. Poinformuje o tym ce",,,
+repetition_penalty=1.5,2,0,"Wszystko mi pochodzi z ciekawego przypadku - w ostatnich dniach niektórzy osoby przekrocili stopni godzinne pokoju i wygrały o gniewu! Nie mam więcej szczegółów ani powodzeń tego rosyjanskiego procesowania gry na szkole. Niestety to jest tylko skomplikowany humor klasyczny.
+
+To może być interesujące dla osób bezpiecz",,,
+repetition_penalty=1.5,2,1,"Oto kilka słów na temat tego rodzaju obecności:
+
+Smok Boiwana jest jednym z najbardziej popularnych i znaczących czynników atmosfery w wielu miejscach świata.
+
+Czasami on biorą ceoł do kogoś lub coby to potoczyć - może nawet pożar! 
+
+Obiecany Bóg nie powiedział mi jak Cię zaobserwować teraz? Dl",,,
+repetition_penalty=1.5,2,2,"Oto kiedyś w życiu najwygodniej z powiedziemi:
+
+W dziszytnym rocznym 1970 roku mieliśmy kilka let i nie mogliśmy dostać dobra okazji na urodzenie dziecka. Wszystkie teorię tego rodzaju przyszłościowały nagle przez nas nadmierną trudność.
+
+Możłem sobie porozmawianić ze swoją matką lub",,,
+repetition_penalty=1.5,3,0,"Supervised Learning:
+In Supervized Machine Learning (SML), we have labeled data with two variables: an input or feature vector for each sample of training examples.
+The goal in SLM is to learn some function that can be used predictively on new samples based off their inputs.
+
+Unsupervised Learing:
+
+On contrary to it being done using features from existing datasets which has already been provided us before so as not having any labels attached,
+we use unlabeled/unspecific dataset where no",,,
+repetition_penalty=1.5,3,1,"Sure! Let's delve into what ""supervised"" versus ""unsupervised,"" which play crucial roles in machine Learning.
+
+Supervised vs Unsupervised:
+
+1) Supervized (or Stacked): In this type of model training process where we have labeled data available to train on or provide labels for prediction.
+   - The goal is usually two-fold:
+     * To find parameters that maximize accuracy when presented with an input dataset consisting entirely from examples provided as labelled inputs  
+           This typically involves",,,
+repetition_penalty=1.5,3,2,"Supervised Learning vs Unsupervised Learnings
+
+1) Supervized ML:
+   - In this type of machine-learning task where we have labeled data (or target labels).
+     e.g., predicting customer churn in sales.
+   
+2) Undersigned Machine-Learning Task: 
+  We don't know which features to use for prediction until training time.
+
+3a)
+Unseen Data :
+- The model must be trained on unseen or new examples that haven’t been seen before during its development",,,
+repetition_penalty=1.5,4,0,"the light of dawn began to filter through the curtains as I stepped into my new apartment on this serene morning in early spring.
+
+The room was spacious but cozy; soft lights casting long shadows across old furniture with warm hues that seemed almost magical under these bright blue skies above me now known for their calming properties - not just from nature's breath-taking beauty alone!
+
+I made myself at home quickly within an hour or so before breakfast when it finally started pouring down rain like its own kind magic! It rained",,,
+repetition_penalty=1.5,4,1,"...The room was quiet save for an occasional sound of footsteps or distant laughter from within it.
+
+As he stepped forward cautiously into what seemed like another world - his eyes darting about in search of any sign that this place belonged to him -
+
+""Ah,"" he said softly as if responding instinctively rather than with thought,
+
+""...you're not quite right."" He paused before continuing:
+
+""I am neither here nor there.""
+
+His voice carried no more convincing words then ""I do n't belong"", but something",,,
+repetition_penalty=1.5,4,2,"The sound of footsteps echoed through the hall as they stepped inside.
+
+""Who is this?"" asked Tien in an eager tone when he entered cautiously behind his brother's back into their room on the second floor at 239-104 East St., Los Angeles City Hall Building Suite A857
+
+Tian was about to say something but noticed that there were no keys or locks affixed around him like usual - instead it had been left where everyone knew would be safe from pr",,,
+greedy,0,0,"Mechanizm uwagi w modelach Transformer jest bardzo ważny i kluczowy w procesie naturalnego rozwoju i wykorzystaniu modeli. Warto zrozumieć, że uwagi to proces, który umożliwia komunikację między modelem i danych, a także umożliwiająca przetwarzanie danych w formie, które jest odpowiednie do modelu. W modelach Transformer, uwagi to proces, który umożliwia komunikację między modelem i",,,
+greedy,1,0,"""Pan Tadeusza"" jest znany jako ""The Last of the Mohicans"" (Wielu Złotych), a nie ""Pana Tadeusza"". W 1826 roku utwor został wydany przez Francisza Scotta, który był profesjonalistą w sztuki i literaturze.",,,
+greedy,2,0,"Wartość, że smok boi się ognia, jest bardzo skomplikowana i niezwykle skomplikowana. Wartość, że smok boi się ognia, może być skomplikowana w zależności od wielu czynników, takich jak:
+
+1. Wartość ognia: Jeśli ognia jest bardzo ciepła, smok może boić się, jeśli o",,,
+greedy,3,0,"Supervised learning and unsupervised learning are two main types of machine learning algorithms used for data analysis and pattern recognition. The key difference between the two is the type of data they are trained on.
+
+Supervised learning involves training a model on a labeled dataset, where the input data (features) and the corresponding output data (labels) are provided. The model learns to map the input data to the output data based on the labeled data. The goal of supervised learning is to predict the output data based",,,
+greedy,4,0,"The door slowly opened and a warm, welcoming light filtered through the cracks, casting a soft glow over the room. The air was filled with the scent of freshly baked bread and the aroma of freshly brewed coffee, mingling with the faint sound of a gentle breeze rustling through the trees. The room was cozy, with a soft, plush carpet and a comfortable, plush sofa. The walls were adorned with a variety of paintings and photographs, each one telling a story or a tale. The fireplace was",,,
+sampling(base),0,0,"Mechanizm uwagi w modelach Transformer to proces, który jest używany do obliczać i poprawić zmiennoprzecinkowe w modelach, które są wykorzystywane do rozpoznawania i analizowania danych. Warto zapisać, że tego mechanizmu nie jest w pełni zrozumieni, ale jest to prawdziwa kwestia, której wymaga się zrozumienia i roz",,,
+sampling(base),0,1,"Mechanizm uwagi w modelach Transformer jest kluczowym elementem, który pozwala na utratę czasu i efektywność w przewidywaniu i interpretacji danych. Zawsze powinien być uwzględniony, ale może być również włączone w certainie przypadkach. Zamiast tego, aby opowiedzieć kilka zdaniach o tym, jak to działa, mogę wymien",,,
+sampling(base),0,2,"Mechanizm uwagi w modelach Transformer jest zastosowany w wielu tematach, szczególnie w innych ekspertach języków naturalnych, ale także w innych spektrach. W ramach mechanizmu uwagi w modelach Transformer wykorzystuje się komputerowy proces przestrzenowy, który pomaga w rozpoznawaniu i wykorzystaniu krytyki (w tym kryterium optymal",,,
+sampling(base),1,0,"""Pan Tadeusza"" jest odkrytym pisemem, który utworzono przez Hiszpanskiej akademii nauk i poświęcił się wiedzy ziemskiej. Niektóre osoby, które mogłyby być znane odpowiednio za to, które utworzył, to:
+
+1. Włoski: Oto kilka znanych narodów, które mogłyby być odpowiednio za",,,
+sampling(base),1,1,"""Pan Tadeusza"" jest znane jako wydanie filozoficzne z 1899 roku. W tym wydaniu zapisano przez Francisza Tadeusza Kowalskiego (1849-1904). W 1899 roku Kowalski utwor zapisany ""Pan Tadeusza"" został wydany przez Wielkopolskiej Akademii Powszechnych N",,,
+sampling(base),1,2,"Oto kilka informacji na temat tego, jak to pytanie polega:
+
+1. ""Pana Tadeusza"" to nie tylko unikalny tytuł, ale także tytuł autora i czasu wydania.
+
+2. Twój pytanie polega na tym, że ""Pana Tadeusza"" jest unikalnym tytułem, który został utworzony przez Francisza Tadeusza, który był autorem tego pisownika.
+
+3.",,,
+sampling(base),2,0,"Wszystko mi się nie wpadzie, ale powinieneś pomyśleć o smoku, który boi się ogniam. Może to być coś, co po prostu nie zawsze zachowuje się zgodnie z normami i prawem, może to być ochrona, rezerwacja, zbyt duża ilość kosztów, a może to coś innego. Nie mogę przynieść niestosowej",,,
+sampling(base),2,1,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+W powietrzu śmiertelnego, na zewnątrz, smok zaczął boić się ogniem. Zawsze zaczynając od najgorszego, w pełni zanim zrozumiał, że to ognia, bo w końcu był tak zły, że nie mógł przestać się czuć, że",,,
+sampling(base),2,2,"Oto krótkie opowiadanie o smoku, który boi się ognia:
+
+Smok, który zaczyna się boić przed ogniem, może być niewielkie i czyste, ale do niego nie wychodzi to samo. Wszystko, co odwołuje się do smoku, zaczyna się boić, ale nie wspaniło się z ogniem. Wszystko, co odwoł",,,
+sampling(base),3,0,"Supervised and unsupervised learning are two different types of machine learning techniques used for data analysis and pattern recognition. Each has its own unique approach and applications.
+
+### Supervised Learning
+Supervised learning is a type of machine learning where the model is trained on a dataset with labeled examples. In supervised learning, the model learns to predict the output based on the input data. The labeled examples provide the model with the correct output, which is used to adjust the model's parameters to improve its performance.",,,
+sampling(base),3,1,"Sure, I'd be happy to explain the difference between supervised and unsupervised learning.
+
+Supervised Learning:
+Supervised learning is a type of machine learning where we have a labeled dataset. In this type of learning, the model is trained to learn a mapping from input data to output data. The model learns to make predictions based on the labeled data, and it uses the output data to adjust the model's parameters to improve its accuracy.
+
+Unsupervised Learning:
+Unsupervised learning is a type",,,
+sampling(base),3,2,"Supervised and unsupervised learning are two different types of machine learning algorithms used to analyze and extract useful information from data. The main difference between the two is the type of data they work with and the specific goal they are trying to achieve.
+
+Supervised learning is a type of machine learning where the model is trained on a labeled dataset, which contains both input and output data. The input data consists of features that the model can use to make predictions or classifications, while the output data contains the correct",,,
+sampling(base),4,0,"the light of dawn began to filter through the curtains, casting a soft, golden glow across the room. The air was crisp and fresh, carrying the scent of blooming flowers and the warm breath of the sun. The sound of birds chirping and the distant hum of a nearby street filled the air, creating a soothing melody that seemed to comfort the soul. The room was a sanctuary, a place where the world seemed to slow down, and the peace and tranquility were truly palpable. The",,,
+sampling(base),4,1,"...The door slowly opened, revealing a room filled with the soft glow of moonlight filtering through the windows. The room was cozy, with soft cushions and a fireplace that radiated warmth. A warm fire crackled beneath the old wooden table, and a small table set with some tea and some snacks was placed nearby. The aroma of tea and snacks filled the air, and the aroma of a familiar aroma wafted through the room, making the person inside feel comfortable and at home.
+
+The person",,,
+sampling(base),4,2,"The door slowly opened and a warm, familiar light filtered through the cracks. A soft, comforting sound echoed through the hallway, drawing the attention of the two travelers. They stepped forward cautiously, their eyes scanning the room for any sign of danger or intrusion. The room was dimly lit, with a small, comfortable sofa and a small desk by the window. The furniture was arranged in a simple, yet inviting manner, with a few comfortable armchairs and a comfortable chair placed against the window.",,,

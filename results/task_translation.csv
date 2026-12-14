@@ -1,0 +1,46 @@
+system,source,hypothesis,reference
+nllb EN→PL,Artificial intelligence is changing the world.,Sztuczna inteligencja zmienia świat.,Sztuczna inteligencja zmienia świat.
+nllb EN→PL,I would like to book a table for two.,Chciałbym zarezerwować stół na dwoje.,Chciałbym zarezerwować stolik dla dwóch osób.
+nllb EN→PL,The train to Kraków leaves at eight o'clock.,Pociąg do Krakowa odjeżdża o ósmej.,Pociąg do Krakowa odjeżdża o ósmej.
+nllb EN→PL,She has been learning Polish for three years.,Uczy się polskiego od trzech lat.,Uczy się polskiego od trzech lat.
+nllb EN→PL,The weather will be sunny tomorrow.,Jutro będzie słonecznie.,Jutro będzie słonecznie.
+nllb EN→PL,Please send me the report by Friday.,Proszę wysłać mi raport do piątku.,Proszę przesłać mi raport do piątku.
+nllb EN→PL,Neural networks learn from large amounts of data.,Sieci neuronowe uczą się z dużych ilości danych.,Sieci neuronowe uczą się na dużych ilościach danych.
+nllb EN→PL,Where is the nearest pharmacy?,Gdzie jest najbliższa apteka?,Gdzie jest najbliższa apteka?
+nllb EN→PL,The company announced record profits this quarter.,Firma ogłosiła rekordowe zyski w tym kwartale.,Firma ogłosiła w tym kwartale rekordowe zyski.
+nllb EN→PL,Can you help me find my keys?,Pomożesz mi znaleźć klucze?,Czy możesz mi pomóc znaleźć klucze?
+nllb EN→PL,The new law will come into force next year.,Nowa ustawa wejdzie w życie w przyszłym roku.,Nowa ustawa wejdzie w życie w przyszłym roku.
+nllb EN→PL,The students passed the exam despite the difficulties.,Uczniowie zdawali egzamin pomimo trudności.,Studenci zdali egzamin mimo trudności.
+nllb EN→PL,This book was written by a famous Polish author.,Ta książka została napisana przez słynnego polskiego pisarza.,Tę książkę napisał znany polski autor.
+nllb EN→PL,The doctor recommended a healthy diet and regular exercise.,Lekarz zalecił zdrową dietę i regularne ćwiczenia.,Lekarz zalecił zdrową dietę i regularne ćwiczenia.
+nllb EN→PL,We are planning a trip to the mountains in July.,W lipcu planujemy wycieczkę do gór.,Planujemy wyjazd w góry w lipcu.
+nllb PL→EN,Sztuczna inteligencja zmienia świat.,Artificial intelligence is changing the world.,Artificial intelligence is changing the world.
+nllb PL→EN,Chciałbym zarezerwować stolik dla dwóch osób.,I'd like to reserve a table for two.,I would like to book a table for two.
+nllb PL→EN,Pociąg do Krakowa odjeżdża o ósmej.,The train to Krakow leaves at eight.,The train to Kraków leaves at eight o'clock.
+nllb PL→EN,Uczy się polskiego od trzech lat.,She's been learning Polish for three years.,She has been learning Polish for three years.
+nllb PL→EN,Jutro będzie słonecznie.,It's going to be sunny tomorrow.,The weather will be sunny tomorrow.
+nllb PL→EN,Proszę przesłać mi raport do piątku.,Please send me your report by Friday.,Please send me the report by Friday.
+nllb PL→EN,Sieci neuronowe uczą się na dużych ilościach danych.,Neural networks learn from large amounts of data.,Neural networks learn from large amounts of data.
+nllb PL→EN,Gdzie jest najbliższa apteka?,Where's the nearest pharmacy?,Where is the nearest pharmacy?
+nllb PL→EN,Firma ogłosiła w tym kwartale rekordowe zyski.,The company posted record profits this quarter.,The company announced record profits this quarter.
+nllb PL→EN,Czy możesz mi pomóc znaleźć klucze?,Can you help me find the keys?,Can you help me find my keys?
+nllb PL→EN,Nowa ustawa wejdzie w życie w przyszłym roku.,The new law goes into effect next year.,The new law will come into force next year.
+nllb PL→EN,Studenci zdali egzamin mimo trudności.,The students passed the exam despite the difficulties.,The students passed the exam despite the difficulties.
+nllb PL→EN,Tę książkę napisał znany polski autor.,This book was written by a well-known Polish author.,This book was written by a famous Polish author.
+nllb PL→EN,Lekarz zalecił zdrową dietę i regularne ćwiczenia.,The doctor recommended a healthy diet and regular exercise.,The doctor recommended a healthy diet and regular exercise.
+nllb PL→EN,Planujemy wyjazd w góry w lipcu.,We're planning a trip to the mountains in July.,We are planning a trip to the mountains in July.
+marian PL→EN,Sztuczna inteligencja zmienia świat.,Artificial intelligence changes the world.,Artificial intelligence is changing the world.
+marian PL→EN,Chciałbym zarezerwować stolik dla dwóch osób.,I'd like to book a table for two.,I would like to book a table for two.
+marian PL→EN,Pociąg do Krakowa odjeżdża o ósmej.,The train to Krakow leaves at 8:00.,The train to Kraków leaves at eight o'clock.
+marian PL→EN,Uczy się polskiego od trzech lat.,He has been learning Polish for three years.,She has been learning Polish for three years.
+marian PL→EN,Jutro będzie słonecznie.,It'll be sunny tomorrow.,The weather will be sunny tomorrow.
+marian PL→EN,Proszę przesłać mi raport do piątku.,Send me the report by Friday.,Please send me the report by Friday.
+marian PL→EN,Sieci neuronowe uczą się na dużych ilościach danych.,The neural networks learn on a large amount of data.,Neural networks learn from large amounts of data.
+marian PL→EN,Gdzie jest najbliższa apteka?,Where's the nearest pharmacy?,Where is the nearest pharmacy?
+marian PL→EN,Firma ogłosiła w tym kwartale rekordowe zyski.,The company announced record profits this quarter.,The company announced record profits this quarter.
+marian PL→EN,Czy możesz mi pomóc znaleźć klucze?,Can you help me find the keys?,Can you help me find my keys?
+marian PL→EN,Nowa ustawa wejdzie w życie w przyszłym roku.,The new law will enter into force next year.,The new law will come into force next year.
+marian PL→EN,Studenci zdali egzamin mimo trudności.,Students passed the exam despite difficulties.,The students passed the exam despite the difficulties.
+marian PL→EN,Tę książkę napisał znany polski autor.,This book was written by a well-known Polish author.,This book was written by a famous Polish author.
+marian PL→EN,Lekarz zalecił zdrową dietę i regularne ćwiczenia.,Your doctor has recommended a healthy diet and regular exercise.,The doctor recommended a healthy diet and regular exercise.
+marian PL→EN,Planujemy wyjazd w góry w lipcu.,We plan to go to the mountains in July.,We are planning a trip to the mountains in July.

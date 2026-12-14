@@ -1,0 +1,16 @@
+{
+ "model": "gpt2",
+ "arch": "Decoder-only",
+ "params_M": 124.439808,
+ "load_s": 7.5724329999648035,
+ "ram_after_load_mb": 627.98828125,
+ "threads": 2,
+ "device": "cpu",
+ "latency_s": 3.33959081992507,
+ "ttft_ms": 103.24545990054807,
+ "tokens_per_s": 19.24474514038858,
+ "tokens_per_s_decode": 19.539663524470807,
+ "gen_tokens": 64,
+ "ram_peak_mb": 938.5234375,
+ "disk_mb": 474.7155523300171
+}
