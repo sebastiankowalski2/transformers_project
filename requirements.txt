@@ -10,5 +10,6 @@ seaborn
 psutil
 sacrebleu
 tabulate
-# opcjonalnie (interaktywna wizualizacja attention):
-# bertviz
+IPython
+ipykernel
+bertviz
